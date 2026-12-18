@@ -1,5 +1,5 @@
 import { h, fmtDate } from "./dom.js";
-import { CATEGORIES } from "../categories.js";
+import { CATEGORIES } from "../categories.js?v=4";
 
 export function renderLehrbuch(root, ctx) {
   const page = h("div", { class: "page" });

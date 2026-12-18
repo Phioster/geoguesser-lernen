@@ -34,6 +34,8 @@ test("images carry attribution and an allowed license", () => {
         for (const k of ["file", "thumb", "author", "license", "source", "caption"]) assert.ok(img[k], `${s.id} image ${k}`);
         assert.match(new URL(img.thumb).host, /^(upload|thumb)\.wikimedia\.org$/);
         assert.match(new URL(img.source).host, /^commons\.wikimedia\.org$/);
+        const w = /\/(\d+)px-/.exec(img.thumb);
+        assert.ok(w && +w[1] <= 640, `${img.file} thumb too large or unscaled`);
         assert.match(img.license, LICENSE, `${img.file} license ${img.license}`);
       }
   assert.ok(n >= 20, `only ${n} images`);

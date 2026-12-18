@@ -5,7 +5,7 @@ import { embedUrl } from "../streetview.js";
 
 function figure(img) {
   const fig = h("figure", { class: "learn-img" },
-    h("img", { src: img.thumb, alt: img.caption, loading: "lazy" }),
+    h("img", { loading: "lazy", src: img.thumb, alt: img.caption }),
     h("figcaption", {}, img.caption, h("br"),
       h("small", {}, "Foto: ", h("a", { href: img.source, target: "_blank", rel: "noopener" }, `${img.author} · ${img.license}`))));
   fig.querySelector("img").addEventListener("error", () => fig.remove());
@@ -62,6 +62,7 @@ export function renderLearn(root, ctx, { chapter } = {}) {
       h("button", { onclick: () => ctx.show("menu") }, "← Menü"),
       h("h1", {}, "Lernen"),
       h("p", { class: "sub" }, "Arbeite die Themen vor dem Spielen durch. Tippe auf ein Land, um seine Lernkarte und echte Street-View-Eindrücke zu sehen."),
+      ctx.learn.length ? null : h("p", {}, "Lerninhalte konnten nicht geladen werden – Seite neu laden."),
       h("ul", { class: "list" }, ctx.learn.map((c) =>
         h("li", { onclick: () => ctx.show("learn", { chapter: c.id }) },
           h("strong", {}, (ctx.store.isChapterRead(c.id) ? "✓ " : "") + c.title),
@@ -80,6 +81,6 @@ export function renderLearn(root, ctx, { chapter } = {}) {
     h("button", { onclick: () => ctx.show("learn") }, "← Themen"),
     h("h1", {}, ch.title),
     h("p", { class: "sub" }, ch.intro),
-    ch.sections.map((s) => section(ctx, ch.id, s)),
+    ...ch.sections.map((s) => section(ctx, ch.id, s)),
     readBtn);
 }

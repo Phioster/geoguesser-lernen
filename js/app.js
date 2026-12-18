@@ -1,6 +1,6 @@
-import { createStore } from "./store.js";
+import { createStore } from "./store.js?v=4";
 import { loadCountries } from "./countries.js";
-import { renderMenu } from "./ui/menu.js";
+import { renderMenu } from "./ui/menu.js?v=4";
 import { renderGame, endSession } from "./ui/game.js";
 import { renderResult } from "./ui/result.js";
 import { renderCountries } from "./ui/countries.js";
@@ -8,7 +8,7 @@ import { renderTop10 } from "./ui/top10.js";
 import { renderViewer } from "./ui/viewer.js";
 import { renderLehrbuch } from "./ui/lehrbuch.js";
 import { renderBackup } from "./ui/backup.js";
-import { renderLearn } from "./ui/learn.js";
+import { renderLearn } from "./ui/learn.js?v=4";
 
 const screens = {
   menu: renderMenu, game: renderGame, result: renderResult, countries: renderCountries,

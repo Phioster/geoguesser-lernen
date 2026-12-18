@@ -5,7 +5,7 @@ import { pickNext } from "../picker.js";
 import { countryAt } from "../countries.js";
 import { distanceKm, score } from "../geo.js";
 import { summarize } from "../session.js";
-import { CATEGORIES } from "../categories.js";
+import { CATEGORIES } from "../categories.js?v=4";
 
 export function streetViewFrame(pano) {
   if (!EMBED_KEY)
@@ -31,7 +31,7 @@ export function endSession(ctx) {
 }
 
 function lehrbuchDialog(ctx, loc) {
-  const select = h("select", {}, Object.entries(CATEGORIES).map(([k, v]) => h("option", { value: k }, v)));
+  const select = h("select", {}, Object.entries(CATEGORIES).filter(([k]) => k !== "verwechslung").map(([k, v]) => h("option", { value: k }, v)));
   const note = h("textarea", { rows: 3, placeholder: "Was sieht man hier? z. B. „Poller links im Bild“" });
   const dlg = h("dialog", {},
     h("h2", {}, "Als Lehrbuch-Ort merken"),

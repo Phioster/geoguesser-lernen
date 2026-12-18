@@ -1,6 +1,6 @@
 # Baut data/learn.json aus den Inhalten unten und den geprüften Bildern in images.json.
 # Aufruf: python3 tools/learn/build.py
-import json, pathlib
+import json, pathlib, re
 
 here = pathlib.Path(__file__).resolve().parent
 root = here.parents[1]
@@ -9,6 +9,13 @@ IMG = json.loads((here / "images.json").read_text("utf-8"))
 
 def img(key, caption):
     e = dict(IMG[key])
+    t = e["thumb"].split("?")[0]
+    if re.search(r"/\d+px-", t):
+        t = re.sub(r"/\d+px-", "/500px-", t)
+    else:  # Original statt Vorschaubild: auf 500px-Vorschau umschreiben
+        head, tail = t.split("/wikipedia/commons/")
+        t = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{tail}/500px-{tail.rsplit('/', 1)[1]}"
+    e["thumb"] = t
     e["caption"] = caption
     return e
 
@@ -22,7 +29,7 @@ LINKS = "GB IE IM JE MT VI BM JP HK MO TH MY SG ID IN LK BD BT AU NZ ZA LS SZ BW
 CHAPTERS = [
  {"id": "fahrseite", "title": "Fahrseite", "intro": "Der schnellste Ausschluss: Sobald du weißt, auf welcher Seite gefahren wird, fällt rund drei Viertel der Welt weg.", "sections": [
   S("links", "Linksverkehr", "In diesen Ländern fährt man links. Achte auf Gegenverkehr, parkende Autos und darauf, auf welcher Straßenseite die Leitpfosten mit welcher Farbe stehen.", LINKS,
-    ["In Europa nur Großbritannien, Irland, Isle of Man, Jersey und Malta.",
+    ["In Europa: Großbritannien, Irland, Isle of Man, Jersey, Malta (und Zypern, das hier nicht vorkommt).",
      "Sonderfall Amerikanische Jungferninseln: Linksverkehr, aber Autos mit Lenkrad links.",
      "Im südlichen Afrika fast überall links – Ausnahme sind die Länder weiter nördlich wie Ruanda."]),
   S("rechts", "Rechtsverkehr", "Alle anderen Länder fahren rechts. Wenn du Rechtsverkehr siehst, hilft das allein wenig – kombiniere es sofort mit Schrift oder Kennzeichen.", "",
@@ -31,7 +38,7 @@ CHAPTERS = [
  {"id": "schrift", "title": "Schriften & Sprachen", "intro": "Schrift ist oft der eindeutigste Hinweis. Lerne vor allem die Sonderbuchstaben, die nur in einem Land vorkommen.", "sections": [
   S("kyrillisch", "Kyrillisch", "Kyrillisch schreiben mehrere Länder – unterscheide sie an einzelnen Buchstaben.", "RU UA BG RS MK MN KG KZ ME",
     ["„ы“ und „э“ → Russland (oder Kasachstan/Kirgisistan/Mongolei).", "„і“, „ї“, „є“ → Ukraine.", "Viele „ъ“, kein „ы“ → Bulgarien.",
-     "„ђ“, „ћ“ → Serbien; „ѓ“, „ќ“ → Nordmazedonien.", "„ө“, „ү“ → Mongolei oder Kirgisistan; „ә“, „қ“, „ұ“ → Kasachstan."]),
+     "„ђ“, „ћ“ → Serbien; „ѓ“, „ќ“ → Nordmazedonien.", "„ө“, „ү“ → Mongolei, Kirgisistan oder Kasachstan; „ә“, „қ“, „ұ“ → Kasachstan."]),
   S("osteuropa", "Lateinschrift Mittel- & Osteuropa", "Viele Länder nutzen Lateinschrift mit eigenen Häkchen und Strichen. Ein einziger Buchstabe reicht oft.", "PL CZ SK HU RO HR SI LT LV EE TR AL",
     ["„ł“ → Polen.", "„ř“, „ů“ → Tschechien; „ľ“, „ô“, „ä“ → Slowakei.", "„ő“, „ű“ → Ungarn.", "„ș“, „ț“, „ă“ → Rumänien.",
      "„ć“, „đ“ → Kroatien (Slowenien hat nur „č“, „š“, „ž“).", "„ą“, „ė“, „į“ → Litauen; „ā“, „ķ“, „ņ“ → Lettland; „õ“ → Estland.",
@@ -52,7 +59,7 @@ CHAPTERS = [
      "„Jalan“ → Malaysia, Indonesien oder Singapur; Englisch/Filipino → Philippinen."]),
  ]},
  {"id": "kennzeichen", "title": "Kennzeichen", "intro": "Farbe und Form der Nummernschilder sieht man oft schon aus der Ferne – auch wenn die Zahlen unscharf sind.", "sections": [
-  S("gelb", "Gelbe Kennzeichen", "Vorne und hinten gelb gibt es nur in wenigen Ländern unserer Liste.", "NL LU IL CO GB",
+  S("gelb", "Gelbe Kennzeichen", "Gelbe Kennzeichen gibt es nur in wenigen Ländern unserer Liste.", "NL LU IL CO GB",
     ["Niederlande und Luxemburg: gelb mit EU-Streifen.", "Israel: gelb mit blauem Streifen links (IL).", "Kolumbien: gelb, in Südamerika einzigartig.",
      "Großbritannien: nur hinten gelb, vorne weiß."],
     [img("nl_kz", "Niederlande: gelbes Kennzeichen mit EU-Streifen"), img("il_kz", "Israel: gelb mit blauem IL-Streifen"), img("co_kz", "Kolumbien: gelbes Kennzeichen")]),
@@ -113,7 +120,7 @@ CHAPTERS = [
   S("nadelwald", "Nadelwald & Birken", "Kühle Wälder aus Kiefern, Fichten und Birken: Skandinavien, Baltikum, Russland, Kanada.", "FI SE NO EE LV LT RU CA",
     ["Gelbe Mittellinie → Finnland oder Norwegen; weiße → Schweden oder Baltikum.", "Fast nur Birken, Plattenbauten → Russland."],
     [img("birken", "Russland (Baikalsee): Birkenwald")]),
-  S("mittelmeer", "Mittelmeer", "Olivenbäume, Zypressen, Pinien und trockene Hänge rund ums Mittelmeer.", "ES PT IT GR HR AL ME TR TN MT CY".replace(" CY", ""),
+  S("mittelmeer", "Mittelmeer", "Olivenbäume, Zypressen, Pinien und trockene Hänge rund ums Mittelmeer.", "ES PT IT GR HR AL ME TR TN MT",
     ["Viel Eukalyptus → Portugal oder Nordspanien.", "Schlanke Zypressen und Schirmpinien → Italien.", "Gelblicher Kalkstein überall → Malta."]),
   S("hochland", "Hochgebirge & Hochland", "Hoch gelegene, karge Landschaften: Anden, Himalaya, Zentralasien, Lesotho.", "BO PE EC LS BT KG",
     ["Kahles Hochland mit Büschelgras auf fast 4000 m → Bolivien oder Peru.", "Rundhütten aus Stein im kahlen Hochland → Lesotho."],

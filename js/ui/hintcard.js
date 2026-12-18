@@ -1,5 +1,5 @@
 import { h } from "./dom.js";
-import { CATEGORIES } from "../categories.js";
+import { CATEGORIES } from "../categories.js?v=4";
 
 export function statsLine(ctx, code) {
   const s = ctx.store.countryStats(code);

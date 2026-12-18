@@ -96,3 +96,5 @@ dialog label { display: flex; flex-direction: column; gap: .3em; margin: .6em 0;
 .impression { position: relative; height: 230px; overflow: hidden; border-radius: 10px; background: #222; }
 .impression iframe { position: absolute; left: 0; right: 0; width: 100%; border: 0;
   top: calc(-1 * var(--sv-hide-top)); height: calc(100% + var(--sv-hide-top) + var(--sv-hide-bottom)); }
+.learn-section ul.tips { list-style: disc; padding-left: 1.2em; }
+.learn-section ul.tips li { display: list-item; border-top: 0; padding: 0; }
