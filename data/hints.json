@@ -1048,5 +1048,550 @@
     "text": "Flache Felder, Sonnenblumen, Plattenbauten."
    }
   ]
+ },
+ "US": {
+  "name": "USA",
+  "items": [
+   {
+    "id": "US-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "US-linien",
+    "cat": "schilder",
+    "text": "Gelbe Mittellinie, weiße Randlinien; grüne Wegweiser, Tempo in „MPH“."
+   },
+   {
+    "id": "US-holz",
+    "cat": "masten",
+    "text": "Holzmasten mit vielen Leitungen und Transformatoren-Tonnen."
+   },
+   {
+    "id": "US-kz",
+    "cat": "kennzeichen",
+    "text": "Bunte Kennzeichen je Bundesstaat; in vielen Staaten vorne gar kein Kennzeichen."
+   },
+   {
+    "id": "US-weite",
+    "cat": "landschaft",
+    "text": "Breite Straßen, große Pick-ups, Briefkästen auf Pfosten am Straßenrand."
+   }
+  ]
+ },
+ "CA": {
+  "name": "Kanada",
+  "items": [
+   {
+    "id": "CA-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "CA-kmh",
+    "cat": "schilder",
+    "text": "Wie USA (gelbe Mittellinie), aber Tempo in km/h; in Québec Stoppschild „ARRÊT“."
+   },
+   {
+    "id": "CA-holz",
+    "cat": "masten",
+    "text": "Holzmasten wie in den USA."
+   },
+   {
+    "id": "CA-wald",
+    "cat": "landschaft",
+    "text": "Viel Nadelwald, weite Prärie im Westen, Häuser mit Holzverkleidung."
+   }
+  ]
+ },
+ "MX": {
+  "name": "Mexiko",
+  "items": [
+   {
+    "id": "MX-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "MX-alto",
+    "cat": "schilder",
+    "text": "Stoppschild „ALTO“; viele Bodenschwellen („topes“) mit gelber Markierung."
+   },
+   {
+    "id": "MX-spanisch",
+    "cat": "schrift",
+    "text": "Spanisch; bemalte Werbung direkt auf Hauswänden ist sehr häufig."
+   },
+   {
+    "id": "MX-trocken",
+    "cat": "landschaft",
+    "text": "Im Norden Wüste mit Kakteen, im Süden grün; flache Betonhäuser mit Bewehrungsstäben auf dem Dach."
+   }
+  ]
+ },
+ "GT": {
+  "name": "Guatemala",
+  "items": [
+   {
+    "id": "GT-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "GT-alto",
+    "cat": "schilder",
+    "text": "Stoppschild „ALTO“ wie in Mexiko."
+   },
+   {
+    "id": "GT-vulkane",
+    "cat": "landschaft",
+    "text": "Vulkane und steile grüne Berge, bunte umgebaute Schulbusse („Chicken Buses“)."
+   }
+  ]
+ },
+ "PA": {
+  "name": "Panama",
+  "items": [
+   {
+    "id": "PA-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "PA-spanisch",
+    "cat": "schrift",
+    "text": "Spanische Schilder, Stoppschild „PARE“."
+   },
+   {
+    "id": "PA-tropen",
+    "cat": "landschaft",
+    "text": "Tropisch grün, flach bis hügelig, einfache Betonhäuser."
+   }
+  ]
+ },
+ "DO": {
+  "name": "Dominikanische Republik",
+  "items": [
+   {
+    "id": "DO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "DO-karibik",
+    "cat": "landschaft",
+    "text": "Karibisch: Palmen, bunte Häuser, sehr viele Motorräder."
+   },
+   {
+    "id": "DO-spanisch",
+    "cat": "schrift",
+    "text": "Spanische Schilder, Stoppschild „PARE“."
+   }
+  ]
+ },
+ "PR": {
+  "name": "Puerto Rico",
+  "items": [
+   {
+    "id": "PR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "PR-pare",
+    "cat": "schilder",
+    "text": "US-Schilderstil, aber Spanisch: Stoppschild „PARE“; Entfernungen in km, Tempo in mph."
+   },
+   {
+    "id": "PR-tropen",
+    "cat": "landschaft",
+    "text": "Tropische Hügel, Betonhäuser mit Gittern vor Fenstern."
+   }
+  ]
+ },
+ "VI": {
+  "name": "Amerikanische Jungferninseln",
+  "items": [
+   {
+    "id": "VI-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr, obwohl die Autos Lenkrad links haben – sehr ungewöhnlich."
+   },
+   {
+    "id": "VI-us",
+    "cat": "schilder",
+    "text": "US-Schilder und US-Kennzeichen."
+   },
+   {
+    "id": "VI-insel",
+    "cat": "landschaft",
+    "text": "Steile, grüne Inseln mit Blick aufs Meer."
+   }
+  ]
+ },
+ "CW": {
+  "name": "Curaçao",
+  "items": [
+   {
+    "id": "CW-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "CW-nl",
+    "cat": "schrift",
+    "text": "Niederländisch und Papiamentu auf Schildern."
+   },
+   {
+    "id": "CW-trocken",
+    "cat": "landschaft",
+    "text": "Trocken mit Kakteen, bunte Kolonialhäuser."
+   }
+  ]
+ },
+ "BM": {
+  "name": "Bermuda",
+  "items": [
+   {
+    "id": "BM-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "BM-pastell",
+    "cat": "landschaft",
+    "text": "Pastellfarbene Häuser mit weißen, gestuften Dächern; schmale Straßen mit Mauern."
+   },
+   {
+    "id": "BM-kz",
+    "cat": "kennzeichen",
+    "text": "Kleine Autos und viele Roller – große Autos sind dort kaum erlaubt."
+   }
+  ]
+ },
+ "GL": {
+  "name": "Grönland",
+  "items": [
+   {
+    "id": "GL-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "GL-kahl",
+    "cat": "landschaft",
+    "text": "Keine Bäume, Fels, bunte Holzhäuser, oft Schnee."
+   },
+   {
+    "id": "GL-kalaallisut",
+    "cat": "schrift",
+    "text": "Grönländisch: sehr lange Wörter mit vielen „q“, z. B. „aqqusinersuaq“."
+   }
+  ]
+ },
+ "MQ": {
+  "name": "Martinique",
+  "items": [
+   {
+    "id": "MQ-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "MQ-frankreich",
+    "cat": "schilder",
+    "text": "Französische Schilder und französische EU-Kennzeichen."
+   },
+   {
+    "id": "MQ-tropen",
+    "cat": "landschaft",
+    "text": "Tropisch grün, Bananenplantagen, Vulkanberg im Norden."
+   }
+  ]
+ },
+ "CO": {
+  "name": "Kolumbien",
+  "items": [
+   {
+    "id": "CO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "CO-kz",
+    "cat": "kennzeichen",
+    "text": "Gelbe Kennzeichen – in Südamerika sehr eindeutig."
+   },
+   {
+    "id": "CO-anden",
+    "cat": "landschaft",
+    "text": "Steile grüne Andenhänge, Kaffeeplantagen, bunte Häuser."
+   },
+   {
+    "id": "CO-spanisch",
+    "cat": "schrift",
+    "text": "Spanisch; Stoppschild „PARE“."
+   }
+  ]
+ },
+ "EC": {
+  "name": "Ecuador",
+  "items": [
+   {
+    "id": "EC-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "EC-anden",
+    "cat": "landschaft",
+    "text": "Anden mit Vulkanen, Hochland-Dörfer, an der Küste Bananen."
+   },
+   {
+    "id": "EC-spanisch",
+    "cat": "schrift",
+    "text": "Spanisch; Stoppschild „PARE“."
+   }
+  ]
+ },
+ "PE": {
+  "name": "Peru",
+  "items": [
+   {
+    "id": "PE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "PE-wueste",
+    "cat": "landschaft",
+    "text": "An der Küste Sandwüste mit unfertigen Ziegelhäusern, im Inland hohe Anden."
+   },
+   {
+    "id": "PE-spanisch",
+    "cat": "schrift",
+    "text": "Spanisch; viele Mototaxis (dreirädrig)."
+   }
+  ]
+ },
+ "BO": {
+  "name": "Bolivien",
+  "items": [
+   {
+    "id": "BO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "BO-altiplano",
+    "cat": "landschaft",
+    "text": "Kahles Hochland (Altiplano) auf fast 4000 m, Lehmziegelhäuser."
+   },
+   {
+    "id": "BO-spanisch",
+    "cat": "schrift",
+    "text": "Spanische Schilder; Stoppschild „PARE“."
+   }
+  ]
+ },
+ "CL": {
+  "name": "Chile",
+  "items": [
+   {
+    "id": "CL-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "CL-anden",
+    "cat": "landschaft",
+    "text": "Oft schneebedeckte Anden im Hintergrund; im Norden Wüste, im Süden Wald."
+   },
+   {
+    "id": "CL-spanisch",
+    "cat": "schrift",
+    "text": "Spanisch; Stoppschild „PARE“."
+   }
+  ]
+ },
+ "AR": {
+  "name": "Argentinien",
+  "items": [
+   {
+    "id": "AR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "AR-kz",
+    "cat": "kennzeichen",
+    "text": "Mercosur-Kennzeichen: weiß mit blauem Balken oben."
+   },
+   {
+    "id": "AR-pampa",
+    "cat": "landschaft",
+    "text": "Sehr flache Pampa mit Weideland und langen geraden Straßen."
+   },
+   {
+    "id": "AR-spanisch",
+    "cat": "schrift",
+    "text": "Spanisch; Stoppschild „PARE“."
+   }
+  ]
+ },
+ "UY": {
+  "name": "Uruguay",
+  "items": [
+   {
+    "id": "UY-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "UY-kz",
+    "cat": "kennzeichen",
+    "text": "Mercosur-Kennzeichen: weiß mit blauem Balken oben."
+   },
+   {
+    "id": "UY-gras",
+    "cat": "landschaft",
+    "text": "Sanfte Graslandschaft, Eukalyptusreihen, wenige Hügel."
+   }
+  ]
+ },
+ "BR": {
+  "name": "Brasilien",
+  "items": [
+   {
+    "id": "BR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "BR-portug",
+    "cat": "schrift",
+    "text": "Portugiesisch (nicht Spanisch!): „rua“, „ã“, „ç“."
+   },
+   {
+    "id": "BR-kz",
+    "cat": "kennzeichen",
+    "text": "Mercosur-Kennzeichen: weiß mit blauem Balken oben."
+   },
+   {
+    "id": "BR-rot",
+    "cat": "landschaft",
+    "text": "Rote Erde, tropische Vegetation, Betonmasten."
+   }
+  ]
+ },
+ "AU": {
+  "name": "Australien",
+  "items": [
+   {
+    "id": "AU-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "AU-gelb",
+    "cat": "schilder",
+    "text": "Gelbe rautenförmige Warnschilder, z. B. mit Känguru."
+   },
+   {
+    "id": "AU-outback",
+    "cat": "landschaft",
+    "text": "Eukalyptus, rote Erde, sehr weite leere Landschaften."
+   },
+   {
+    "id": "AU-weiss",
+    "cat": "poller",
+    "text": "Weiße Leitpfosten mit rotem Reflektor."
+   }
+  ]
+ },
+ "NZ": {
+  "name": "Neuseeland",
+  "items": [
+   {
+    "id": "NZ-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "NZ-maori",
+    "cat": "schrift",
+    "text": "Viele Māori-Ortsnamen mit „wh“, „ng“, z. B. „Whanganui“, „Wai…“."
+   },
+   {
+    "id": "NZ-gruen",
+    "cat": "landschaft",
+    "text": "Sehr grün, Schafe, Hügel; Holzhäuser mit Wellblechdächern."
+   },
+   {
+    "id": "NZ-gelb",
+    "cat": "schilder",
+    "text": "Gelbe rautenförmige Warnschilder wie in Australien."
+   }
+  ]
+ },
+ "GU": {
+  "name": "Guam",
+  "items": [
+   {
+    "id": "GU-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "GU-us",
+    "cat": "schilder",
+    "text": "US-Schilder und US-Kennzeichen auf einer tropischen Insel."
+   },
+   {
+    "id": "GU-tropen",
+    "cat": "landschaft",
+    "text": "Palmen, flache Betonhäuser (taifunsicher)."
+   }
+  ]
+ },
+ "MP": {
+  "name": "Nördliche Marianen",
+  "items": [
+   {
+    "id": "MP-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "MP-us",
+    "cat": "schilder",
+    "text": "US-Schilder, tropische Insel ähnlich wie Guam."
+   },
+   {
+    "id": "MP-tropen",
+    "cat": "landschaft",
+    "text": "Palmen, Betonhäuser, viele Schilder auch auf Japanisch/Koreanisch."
+   }
+  ]
+ },
+ "AS": {
+  "name": "Amerikanisch-Samoa",
+  "items": [
+   {
+    "id": "AS-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "AS-fale",
+    "cat": "landschaft",
+    "text": "Offene samoanische Häuser („Fale“), steile Vulkanhänge direkt am Meer."
+   },
+   {
+    "id": "AS-us",
+    "cat": "schilder",
+    "text": "US-Schilder, Ortsnamen auf Samoanisch."
+   }
+  ]
  }
 }
