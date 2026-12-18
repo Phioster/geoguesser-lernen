@@ -16,6 +16,11 @@
     "id": "AD-taeler",
     "cat": "landschaft",
     "text": "Nur steile Pyrenäen-Täler, Steinhäuser mit dunklen Schieferdächern, viele Hotels und Läden an der Hauptstraße."
+   },
+   {
+    "id": "AD-veg",
+    "cat": "vegetation",
+    "text": "Kiefernwald an steilen Hängen, darüber Almwiesen; kaum Felder."
    }
   ]
  },
@@ -41,6 +46,19 @@
     "id": "AL-bunker",
     "cat": "landschaft",
     "text": "Kleine Betonbunker (Kuppeln) am Straßenrand, auffällig viele ältere Mercedes."
+   },
+   {
+    "id": "AL-veg",
+    "cat": "vegetation",
+    "text": "Mittelmeer-Buschland (Macchia), Olivenbäume, steinige trockene Hänge; im Inland Eichengestrüpp."
+   },
+   {
+    "id": "AL-x-me",
+    "cat": "verwechslung",
+    "text": "Anders als Montenegro: „ë“ in Wörtern und Betonbunker am Straßenrand.",
+    "vs": [
+     "ME"
+    ]
    }
   ]
  },
@@ -66,6 +84,20 @@
     "id": "AT-alpen",
     "cat": "landschaft",
     "text": "Alpen, Holzbalkone mit Blumen, sehr gepflegte Dörfer."
+   },
+   {
+    "id": "AT-veg",
+    "cat": "vegetation",
+    "text": "Dunkle Fichtenwälder, saftige Almwiesen; im flachen Osten Mais- und Weinbau."
+   },
+   {
+    "id": "AT-x-de",
+    "cat": "verwechslung",
+    "text": "Anders als Deutschland: rot-weiß-rote Ränder am Kennzeichen, keine gelben Ortstafeln.",
+    "vs": [
+     "DE",
+     "CH"
+    ]
    }
   ]
  },
@@ -91,6 +123,20 @@
     "id": "BE-backstein",
     "cat": "landschaft",
     "text": "Backsteinhäuser, oft eng aneinander, Straßen mit Kopfsteinpflaster oder Betonplatten."
+   },
+   {
+    "id": "BE-veg",
+    "cat": "vegetation",
+    "text": "Flache Felder mit Pappelreihen im Norden; im Süden (Ardennen) Fichtenwälder."
+   },
+   {
+    "id": "BE-x-nl",
+    "cat": "verwechslung",
+    "text": "Anders als Niederlande: Kennzeichen weiß mit roter Schrift statt gelb.",
+    "vs": [
+     "NL",
+     "LU"
+    ]
    }
   ]
  },
@@ -116,6 +162,20 @@
     "id": "BG-land",
     "cat": "landschaft",
     "text": "Plattenbauten in Städten, auf dem Land alte Ladas und rissige Straßen."
+   },
+   {
+    "id": "BG-veg",
+    "cat": "vegetation",
+    "text": "Buchen- und Eichenwälder in den Bergen, Sonnenblumen- und Weizenfelder, Weinberge."
+   },
+   {
+    "id": "BG-x-ru",
+    "cat": "verwechslung",
+    "text": "Anders als Russland/Ukraine: kein „ы“, „э“ oder „і“, dafür viele „ъ“.",
+    "vs": [
+     "RU",
+     "UA"
+    ]
    }
   ]
  },
@@ -141,6 +201,19 @@
     "id": "CH-sprachen",
     "cat": "schrift",
     "text": "Deutsch, Französisch oder Italienisch je nach Region; Deutsch ohne „ß“ („Strasse“)."
+   },
+   {
+    "id": "CH-veg",
+    "cat": "vegetation",
+    "text": "Fichten, sattgrüne Almwiesen, gepflegte Obstwiesen mit Hochstammbäumen."
+   },
+   {
+    "id": "CH-x-at",
+    "cat": "verwechslung",
+    "text": "Anders als Österreich: blaue Ortstafeln und weiße Kennzeichen ohne EU-Streifen.",
+    "vs": [
+     "AT"
+    ]
    }
   ]
  },
@@ -166,6 +239,20 @@
     "id": "CZ-land",
     "cat": "landschaft",
     "text": "Hügel mit Feldern, Dörfer mit orangen Ziegeldächern, Alleen entlang der Landstraßen."
+   },
+   {
+    "id": "CZ-veg",
+    "cat": "vegetation",
+    "text": "Mischwald, große Rapsfelder (im Frühling knallgelb), Obstbaum-Alleen an Landstraßen."
+   },
+   {
+    "id": "CZ-x-sk",
+    "cat": "verwechslung",
+    "text": "Anders als Slowakei: „ř“ und „ů“ kommen nur im Tschechischen vor.",
+    "vs": [
+     "SK",
+     "PL"
+    ]
    }
   ]
  },
@@ -196,6 +283,20 @@
     "id": "DE-deutsch",
     "cat": "schrift",
     "text": "Deutsch mit „ß“; „Straße“, „Weg“, „Platz“."
+   },
+   {
+    "id": "DE-veg",
+    "cat": "vegetation",
+    "text": "Mischwald und Fichtenforste, Rapsfelder, gepflegte Hecken und Gärten."
+   },
+   {
+    "id": "DE-x-at",
+    "cat": "verwechslung",
+    "text": "Gelbe Ortstafeln gibt es so nur in Deutschland (Österreich und Schweiz nicht).",
+    "vs": [
+     "AT",
+     "CH"
+    ]
    }
   ]
  },
@@ -221,6 +322,11 @@
     "id": "DK-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „DK“ und rotem Rand."
+   },
+   {
+    "id": "DK-veg",
+    "cat": "vegetation",
+    "text": "Getreidefelder mit Hecken als Windschutz, wenig Wald, alles sehr flach."
    }
   ]
  },
@@ -246,6 +352,20 @@
     "id": "EE-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „EST“."
+   },
+   {
+    "id": "EE-veg",
+    "cat": "vegetation",
+    "text": "Kiefern und Birken, Moore, flache Wiesen mit Wacholder."
+   },
+   {
+    "id": "EE-x-lv",
+    "cat": "verwechslung",
+    "text": "„õ“ zeigt Estland – in Lettland, Litauen und Finnland gibt es diesen Buchstaben nicht.",
+    "vs": [
+     "LV",
+     "FI"
+    ]
    }
   ]
  },
@@ -271,6 +391,19 @@
     "id": "ES-trocken",
     "cat": "landschaft",
     "text": "Im Süden und Inland trocken mit Olivenhainen und weißen Dörfern; im Norden grün."
+   },
+   {
+    "id": "ES-veg",
+    "cat": "vegetation",
+    "text": "Olivenhaine in langen Reihen, Steineichen, im Sommer gelbes trockenes Gras; im Norden grün mit Eukalyptus."
+   },
+   {
+    "id": "ES-x-pt",
+    "cat": "verwechslung",
+    "text": "Anders als Portugal: kein gelber Streifen rechts am Kennzeichen, „ñ“ statt „ã“.",
+    "vs": [
+     "PT"
+    ]
    }
   ]
  },
@@ -296,6 +429,20 @@
     "id": "FI-wald",
     "cat": "landschaft",
     "text": "Endlose Nadelwälder, Seen, rote oder gelbe Holzhäuser."
+   },
+   {
+    "id": "FI-veg",
+    "cat": "vegetation",
+    "text": "Kiefern, Fichten und Birken, unzählige Seen, Granitfelsen."
+   },
+   {
+    "id": "FI-x-se",
+    "cat": "verwechslung",
+    "text": "Anders als Schweden: gelbe Mittellinie und finnische Doppelvokale („aa“, „ää“).",
+    "vs": [
+     "SE",
+     "NO"
+    ]
    }
   ]
  },
@@ -316,6 +463,11 @@
     "id": "FO-kahl",
     "cat": "landschaft",
     "text": "Baumlose grüne Steilhänge, Schafe, bunte Häuser mit Grasdächern am Fjord."
+   },
+   {
+    "id": "FO-veg",
+    "cat": "vegetation",
+    "text": "Kein einziger Baum, kurzes Gras und Moos auf steilen Hängen."
    }
   ]
  },
@@ -346,6 +498,20 @@
     "id": "FR-franz",
     "cat": "schrift",
     "text": "Französisch: „rue“, „route“, „chemin“, „centre ville“."
+   },
+   {
+    "id": "FR-veg",
+    "cat": "vegetation",
+    "text": "Sehr vielfältig: Platanen-Alleen und Weinberge im Süden, riesige Getreidefelder, Hecken in der Bretagne."
+   },
+   {
+    "id": "FR-x-it",
+    "cat": "verwechslung",
+    "text": "Anders als Italien: rechter blauer Kennzeichenstreifen mit Regionslogo.",
+    "vs": [
+     "IT",
+     "BE"
+    ]
    }
   ]
  },
@@ -371,6 +537,19 @@
     "id": "GB-hecken",
     "cat": "landschaft",
     "text": "Hecken und Steinmauern an engen Landstraßen, Backstein-Reihenhäuser."
+   },
+   {
+    "id": "GB-veg",
+    "cat": "vegetation",
+    "text": "Grüne Weiden mit Schafen, Hecken, einzelne Eichen; im Norden kahle Moorlandschaften."
+   },
+   {
+    "id": "GB-x-ie",
+    "cat": "verwechslung",
+    "text": "Anders als Irland: weiße Randlinien, Warnschilder als Dreieck statt gelber Raute.",
+    "vs": [
+     "IE"
+    ]
    }
   ]
  },
@@ -396,6 +575,11 @@
     "id": "GR-kapellen",
     "cat": "schilder",
     "text": "Kleine Gedenk-Kapellchen auf Pfosten am Straßenrand sind sehr häufig."
+   },
+   {
+    "id": "GR-veg",
+    "cat": "vegetation",
+    "text": "Olivenbäume, schlanke Zypressen, niedrige Macchia, trockene steinige Hänge."
    }
   ]
  },
@@ -421,6 +605,20 @@
     "id": "HR-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „HR“ und rot-weißem Schachbrettwappen in der Mitte."
+   },
+   {
+    "id": "HR-veg",
+    "cat": "vegetation",
+    "text": "An der Küste Pinien, Macchia und kahler Karst; im Inland Maisfelder und Laubwald."
+   },
+   {
+    "id": "HR-x-si",
+    "cat": "verwechslung",
+    "text": "„ć“ und „đ“ zeigen Kroatien – in Slowenien gibt es sie nicht, Serbien schreibt oft kyrillisch.",
+    "vs": [
+     "SI",
+     "RS"
+    ]
    }
   ]
  },
@@ -446,6 +644,20 @@
     "id": "HU-flach",
     "cat": "landschaft",
     "text": "Sehr flach, große Felder, Dörfer mit langen geraden Straßen."
+   },
+   {
+    "id": "HU-veg",
+    "cat": "vegetation",
+    "text": "Endlose Mais- und Sonnenblumenfelder, Robinien (Akazien) am Straßenrand."
+   },
+   {
+    "id": "HU-x-ro",
+    "cat": "verwechslung",
+    "text": "Anders als Rumänien: „ő“/„ű“ und Betonmasten mit Löchern.",
+    "vs": [
+     "RO",
+     "SK"
+    ]
    }
   ]
  },
@@ -471,6 +683,19 @@
     "id": "IE-gruen",
     "cat": "landschaft",
     "text": "Sehr grün, Steinmauern, Hecken, verstreute Einfamilienhäuser."
+   },
+   {
+    "id": "IE-veg",
+    "cat": "vegetation",
+    "text": "Leuchtend grünes Weideland, Hecken und Steinmauern, wenig Wald, Torfmoore."
+   },
+   {
+    "id": "IE-x-gb",
+    "cat": "verwechslung",
+    "text": "Anders als Großbritannien: gelbe Randlinien und gelbe rautenförmige Warnschilder.",
+    "vs": [
+     "GB"
+    ]
    }
   ]
  },
@@ -491,6 +716,11 @@
     "id": "IM-brit",
     "cat": "schilder",
     "text": "Schilder im britischen Stil; Kennzeichen ohne EU-Streifen, oft mit „MN“."
+   },
+   {
+    "id": "IM-veg",
+    "cat": "vegetation",
+    "text": "Grüne Weiden, gelb blühender Ginster, kahle Hügel."
    }
   ]
  },
@@ -511,6 +741,11 @@
     "id": "IS-kahl",
     "cat": "landschaft",
     "text": "Fast keine Bäume, Lavafelder, Moos, Berge und Wasserfälle."
+   },
+   {
+    "id": "IS-veg",
+    "cat": "vegetation",
+    "text": "Keine Bäume; Moos auf Lavafeldern, im Sommer lila Lupinenfelder."
    }
   ]
  },
@@ -536,6 +771,19 @@
     "id": "IT-leitpfosten",
     "cat": "poller",
     "text": "Weiße Leitpfosten mit schwarzem Kopfband und Reflektor."
+   },
+   {
+    "id": "IT-veg",
+    "cat": "vegetation",
+    "text": "Zypressen, schirmförmige Pinien, Olivenhaine und Weinberge."
+   },
+   {
+    "id": "IT-x-fr",
+    "cat": "verwechslung",
+    "text": "Anders als Frankreich: rechter Kennzeichenstreifen ohne Regionslogo.",
+    "vs": [
+     "FR"
+    ]
    }
   ]
  },
@@ -556,6 +804,11 @@
     "id": "JE-insel",
     "cat": "landschaft",
     "text": "Kleine Insel, Granithäuser, enge Straßen, Kennzeichen beginnen mit „J“."
+   },
+   {
+    "id": "JE-veg",
+    "cat": "vegetation",
+    "text": "Kleine Felder mit Hecken, viel Kartoffelanbau, Gärten."
    }
   ]
  },
@@ -576,6 +829,11 @@
     "id": "LI-rheintal",
     "cat": "landschaft",
     "text": "Rheintal mit steilen Bergen, Schweizer Baustil."
+   },
+   {
+    "id": "LI-veg",
+    "cat": "vegetation",
+    "text": "Fichtenwald an den Hängen, Wiesen und Obstgärten im Rheintal."
    }
   ]
  },
@@ -601,6 +859,19 @@
     "id": "LT-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „LT“."
+   },
+   {
+    "id": "LT-veg",
+    "cat": "vegetation",
+    "text": "Kiefern- und Birkenwälder, große Felder, sehr flach."
+   },
+   {
+    "id": "LT-x-lv",
+    "cat": "verwechslung",
+    "text": "Anders als Lettland: „ą“, „ę“, „ė“ statt der lettischen Längenstriche „ā“, „ē“.",
+    "vs": [
+     "LV"
+    ]
    }
   ]
  },
@@ -626,6 +897,19 @@
     "id": "LU-huegel",
     "cat": "landschaft",
     "text": "Hügelig, Wald, gepflegte Steinhäuser."
+   },
+   {
+    "id": "LU-veg",
+    "cat": "vegetation",
+    "text": "Mischwald auf Hügeln, Felder und Weiden."
+   },
+   {
+    "id": "LU-x-be",
+    "cat": "verwechslung",
+    "text": "Anders als Belgien: gelbe Kennzeichen.",
+    "vs": [
+     "BE"
+    ]
    }
   ]
  },
@@ -651,6 +935,20 @@
     "id": "LV-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „LV“."
+   },
+   {
+    "id": "LV-veg",
+    "cat": "vegetation",
+    "text": "Kiefern und Birken, Wiesen, viele unbefestigte Wege."
+   },
+   {
+    "id": "LV-x-lt",
+    "cat": "verwechslung",
+    "text": "Lettische Längenstriche („ā“, „ē“, „ī“) – in Litauen stehen stattdessen „ą“, „ę“.",
+    "vs": [
+     "LT",
+     "EE"
+    ]
    }
   ]
  },
@@ -671,6 +969,11 @@
     "id": "MC-franz",
     "cat": "schrift",
     "text": "Französische Schilder; Kennzeichen ohne EU-Streifen mit Wappen."
+   },
+   {
+    "id": "MC-veg",
+    "cat": "vegetation",
+    "text": "Gepflegte Gärten mit Palmen und Mittelmeerpflanzen zwischen Hochhäusern."
    }
   ]
  },
@@ -691,6 +994,11 @@
     "id": "ME-berge",
     "cat": "landschaft",
     "text": "Sehr bergig, Karst, an der Küste Buchten mit Steinhäusern."
+   },
+   {
+    "id": "ME-veg",
+    "cat": "vegetation",
+    "text": "Kahler Karst und Macchia an der Küste, dichte Buchenwälder in den Bergen."
    }
   ]
  },
@@ -711,6 +1019,20 @@
     "id": "MK-trocken",
     "cat": "landschaft",
     "text": "Trockene Hügel, Gebirge, rote Ziegeldächer."
+   },
+   {
+    "id": "MK-veg",
+    "cat": "vegetation",
+    "text": "Trockene Hügel mit Gras und Büschen, Weinberge, Tabakfelder."
+   },
+   {
+    "id": "MK-x-rs",
+    "cat": "verwechslung",
+    "text": "Anders als Serbien: „ѓ“ und „ќ“ im Kyrillischen, Schrift fast nur kyrillisch.",
+    "vs": [
+     "RS",
+     "BG"
+    ]
    }
   ]
  },
@@ -731,6 +1053,11 @@
     "id": "MT-maltesisch",
     "cat": "schrift",
     "text": "Maltesisch mit „ħ“, „ċ“, „ġ“, „ż“; Englisch ebenfalls."
+   },
+   {
+    "id": "MT-veg",
+    "cat": "vegetation",
+    "text": "Kleine trockene Felder mit Steinmauern, Feigenkakteen, kaum Bäume."
    }
   ]
  },
@@ -761,6 +1088,19 @@
     "id": "NL-nl",
     "cat": "schrift",
     "text": "Niederländisch: „straat“, „weg“, „ij“ häufig."
+   },
+   {
+    "id": "NL-veg",
+    "cat": "vegetation",
+    "text": "Flache Weiden mit Entwässerungsgräben, Pappel- und Weidenreihen."
+   },
+   {
+    "id": "NL-x-be",
+    "cat": "verwechslung",
+    "text": "Anders als Belgien: gelbe Kennzeichen und rote Radwege.",
+    "vs": [
+     "BE"
+    ]
    }
   ]
  },
@@ -786,6 +1126,19 @@
     "id": "NO-fjord",
     "cat": "landschaft",
     "text": "Fjorde, steile Berge, rote und weiße Holzhäuser."
+   },
+   {
+    "id": "NO-veg",
+    "cat": "vegetation",
+    "text": "Fichten, Kiefern und Birken; oberhalb der Baumgrenze nur Fels und Moos."
+   },
+   {
+    "id": "NO-x-se",
+    "cat": "verwechslung",
+    "text": "Anders als Schweden: gelbe Mittellinie und „ø“ statt „ö“.",
+    "vs": [
+     "SE"
+    ]
    }
   ]
  },
@@ -816,6 +1169,20 @@
     "id": "PL-flach",
     "cat": "landschaft",
     "text": "Meist flach, Felder und Kiefernwälder."
+   },
+   {
+    "id": "PL-veg",
+    "cat": "vegetation",
+    "text": "Kiefernwälder auf hellem, sandigem Boden, Birken, große Felder."
+   },
+   {
+    "id": "PL-x-cz",
+    "cat": "verwechslung",
+    "text": "Anders als Tschechien: „ł“ und rot gestreifte Leitpfosten.",
+    "vs": [
+     "CZ",
+     "DE"
+    ]
    }
   ]
  },
@@ -841,6 +1208,19 @@
     "id": "PT-eukalyptus",
     "cat": "landschaft",
     "text": "Viele Eukalyptuswälder, Häuser mit Fliesen und Terrakottadächern."
+   },
+   {
+    "id": "PT-veg",
+    "cat": "vegetation",
+    "text": "Eukalyptuswälder, Korkeichen, Kiefern, Weinberge."
+   },
+   {
+    "id": "PT-x-es",
+    "cat": "verwechslung",
+    "text": "Anders als Spanien: „ã“/„õ“, oft gelber Streifen rechts am Kennzeichen, viel Eukalyptus.",
+    "vs": [
+     "ES"
+    ]
    }
   ]
  },
@@ -866,6 +1246,20 @@
     "id": "RO-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „RO“."
+   },
+   {
+    "id": "RO-veg",
+    "cat": "vegetation",
+    "text": "Mais- und Sonnenblumenfelder, Buchenwald in den Karpaten, Heuhaufen auf Wiesen."
+   },
+   {
+    "id": "RO-x-hu",
+    "cat": "verwechslung",
+    "text": "Anders als Ungarn: „ș“, „ț“, „ă“ statt „ő“, „ű“.",
+    "vs": [
+     "HU",
+     "BG"
+    ]
    }
   ]
  },
@@ -886,6 +1280,11 @@
     "id": "RS-land",
     "cat": "landschaft",
     "text": "Hügelige Felder, unverputzte Backsteinhäuser."
+   },
+   {
+    "id": "RS-veg",
+    "cat": "vegetation",
+    "text": "Maisfelder, Pflaumen- und Obstgärten, Laubwald auf Hügeln."
    }
   ]
  },
@@ -911,6 +1310,20 @@
     "id": "RU-weit",
     "cat": "landschaft",
     "text": "Weite Birkenwälder, Holzhäuser, Plattenbauten."
+   },
+   {
+    "id": "RU-veg",
+    "cat": "vegetation",
+    "text": "Birkenwälder, Kiefern und Fichten; im Süden flache Steppe."
+   },
+   {
+    "id": "RU-x-ua",
+    "cat": "verwechslung",
+    "text": "Anders als Ukraine: „ы“ und „э“, keine „і“/„ї“; Kennzeichen-Flagge rechts.",
+    "vs": [
+     "UA",
+     "BG"
+    ]
    }
   ]
  },
@@ -936,6 +1349,20 @@
     "id": "SE-rot",
     "cat": "landschaft",
     "text": "Rote Holzhäuser mit weißen Ecken, Wälder und Felsen."
+   },
+   {
+    "id": "SE-veg",
+    "cat": "vegetation",
+    "text": "Fichten- und Kiefernwälder, Birken, Granitfelsen, rote Scheunen auf Wiesen."
+   },
+   {
+    "id": "SE-x-no",
+    "cat": "verwechslung",
+    "text": "Anders als Norwegen/Finnland: weiße Mittellinien, „ö“/„ä“.",
+    "vs": [
+     "NO",
+     "FI"
+    ]
    }
   ]
  },
@@ -956,6 +1383,11 @@
     "id": "SI-alpen",
     "cat": "landschaft",
     "text": "Alpen und grüne Hügel, Heuharfen (Holzgestelle) auf Wiesen."
+   },
+   {
+    "id": "SI-veg",
+    "cat": "vegetation",
+    "text": "Dichter Buchen- und Fichtenwald, Weinberge an Hängen, Heuharfen."
    }
   ]
  },
@@ -976,6 +1408,19 @@
     "id": "SK-kz",
     "cat": "kennzeichen",
     "text": "EU-Kennzeichen mit „SK“ und kleinem Wappen."
+   },
+   {
+    "id": "SK-veg",
+    "cat": "vegetation",
+    "text": "Mischwald, Felder, hügelig bis bergig (Tatra im Norden)."
+   },
+   {
+    "id": "SK-x-cz",
+    "cat": "verwechslung",
+    "text": "Anders als Tschechien: „ä“, „ľ“, „ô“ und kein „ř“/„ů“.",
+    "vs": [
+     "CZ"
+    ]
    }
   ]
  },
@@ -996,6 +1441,11 @@
     "id": "SM-kz",
     "cat": "kennzeichen",
     "text": "Kennzeichen ohne EU-Streifen, mit Wappen von San Marino."
+   },
+   {
+    "id": "SM-veg",
+    "cat": "vegetation",
+    "text": "Hügel mit Weinbergen und Mittelmeerpflanzen."
    }
   ]
  },
@@ -1021,6 +1471,19 @@
     "id": "TR-trocken",
     "cat": "landschaft",
     "text": "Viel trockenes Hügelland, Moscheen mit Minaretten in jedem Dorf."
+   },
+   {
+    "id": "TR-veg",
+    "cat": "vegetation",
+    "text": "Trockene Steppe in Anatolien, Pappelreihen; an der Küste Olivenbäume und Pinien."
+   },
+   {
+    "id": "TR-x-gr",
+    "cat": "verwechslung",
+    "text": "Anders als Griechenland: Lateinschrift mit „ı“, „ş“, „ğ“.",
+    "vs": [
+     "GR"
+    ]
    }
   ]
  },
@@ -1046,6 +1509,19 @@
     "id": "UA-flach",
     "cat": "landschaft",
     "text": "Flache Felder, Sonnenblumen, Plattenbauten."
+   },
+   {
+    "id": "UA-veg",
+    "cat": "vegetation",
+    "text": "Sehr dunkle Schwarzerde, riesige Sonnenblumen- und Weizenfelder, Pappelalleen."
+   },
+   {
+    "id": "UA-x-ru",
+    "cat": "verwechslung",
+    "text": "Anders als Russland: „і“, „ї“, „є“ und Kennzeichen-Flagge links.",
+    "vs": [
+     "RU"
+    ]
    }
   ]
  },
@@ -1076,6 +1552,19 @@
     "id": "US-weite",
     "cat": "landschaft",
     "text": "Breite Straßen, große Pick-ups, Briefkästen auf Pfosten am Straßenrand."
+   },
+   {
+    "id": "US-veg",
+    "cat": "vegetation",
+    "text": "Je nach Region: Laubwald im Osten, Kakteen und Yucca im Südwesten, Prärie in der Mitte, Nadelwald im Nordwesten."
+   },
+   {
+    "id": "US-x-ca",
+    "cat": "verwechslung",
+    "text": "Anders als Kanada: Tempo in MPH, Entfernungen in Meilen.",
+    "vs": [
+     "CA"
+    ]
    }
   ]
  },
@@ -1101,6 +1590,19 @@
     "id": "CA-wald",
     "cat": "landschaft",
     "text": "Viel Nadelwald, weite Prärie im Westen, Häuser mit Holzverkleidung."
+   },
+   {
+    "id": "CA-veg",
+    "cat": "vegetation",
+    "text": "Fichten, Kiefern und Birken; Ahornwälder im Osten, flache Weizen-Prärie in der Mitte."
+   },
+   {
+    "id": "CA-x-us",
+    "cat": "verwechslung",
+    "text": "Anders als USA: km/h und km; in Québec Französisch.",
+    "vs": [
+     "US"
+    ]
    }
   ]
  },
@@ -1126,6 +1628,19 @@
     "id": "MX-trocken",
     "cat": "landschaft",
     "text": "Im Norden Wüste mit Kakteen, im Süden grün; flache Betonhäuser mit Bewehrungsstäben auf dem Dach."
+   },
+   {
+    "id": "MX-veg",
+    "cat": "vegetation",
+    "text": "Agaven, Säulenkakteen und Feigenkakteen, Mesquite-Büsche; im Süden tropischer Wald."
+   },
+   {
+    "id": "MX-x-gt",
+    "cat": "verwechslung",
+    "text": "Anders als Guatemala: meist flacher, trockener, mit Kakteen.",
+    "vs": [
+     "GT"
+    ]
    }
   ]
  },
@@ -1146,6 +1661,11 @@
     "id": "GT-vulkane",
     "cat": "landschaft",
     "text": "Vulkane und steile grüne Berge, bunte umgebaute Schulbusse („Chicken Buses“)."
+   },
+   {
+    "id": "GT-veg",
+    "cat": "vegetation",
+    "text": "Kiefern im Hochland, Maisfelder an steilen Hängen, Bananen und Kaffee in tieferen Lagen."
    }
   ]
  },
@@ -1166,6 +1686,11 @@
     "id": "PA-tropen",
     "cat": "landschaft",
     "text": "Tropisch grün, flach bis hügelig, einfache Betonhäuser."
+   },
+   {
+    "id": "PA-veg",
+    "cat": "vegetation",
+    "text": "Regenwald, Teakplantagen, Weiden mit einzelnen großen Tropenbäumen."
    }
   ]
  },
@@ -1186,6 +1711,19 @@
     "id": "DO-spanisch",
     "cat": "schrift",
     "text": "Spanische Schilder, Stoppschild „PARE“."
+   },
+   {
+    "id": "DO-veg",
+    "cat": "vegetation",
+    "text": "Kokospalmen, Bananen, Zuckerrohrfelder, rötliche Erde."
+   },
+   {
+    "id": "DO-x-pr",
+    "cat": "verwechslung",
+    "text": "Anders als Puerto Rico: Schilder nicht im US-Stil, viel ärmlichere Häuser.",
+    "vs": [
+     "PR"
+    ]
    }
   ]
  },
@@ -1206,6 +1744,11 @@
     "id": "PR-tropen",
     "cat": "landschaft",
     "text": "Tropische Hügel, Betonhäuser mit Gittern vor Fenstern."
+   },
+   {
+    "id": "PR-veg",
+    "cat": "vegetation",
+    "text": "Tropisch grün, Flammenbäume mit roten Blüten, Palmen."
    }
   ]
  },
@@ -1226,6 +1769,11 @@
     "id": "VI-insel",
     "cat": "landschaft",
     "text": "Steile, grüne Inseln mit Blick aufs Meer."
+   },
+   {
+    "id": "VI-veg",
+    "cat": "vegetation",
+    "text": "Trockener Buschwald an steilen Hängen, Palmen an der Küste."
    }
   ]
  },
@@ -1246,6 +1794,11 @@
     "id": "CW-trocken",
     "cat": "landschaft",
     "text": "Trocken mit Kakteen, bunte Kolonialhäuser."
+   },
+   {
+    "id": "CW-veg",
+    "cat": "vegetation",
+    "text": "Sehr trocken: Säulenkakteen, Dornbüsche, windschiefe Divi-Divi-Bäume."
    }
   ]
  },
@@ -1266,6 +1819,11 @@
     "id": "BM-kz",
     "cat": "kennzeichen",
     "text": "Kleine Autos und viele Roller – große Autos sind dort kaum erlaubt."
+   },
+   {
+    "id": "BM-veg",
+    "cat": "vegetation",
+    "text": "Palmen, Hibiskus und gepflegte Hecken, sattgrün."
    }
   ]
  },
@@ -1286,6 +1844,11 @@
     "id": "GL-kalaallisut",
     "cat": "schrift",
     "text": "Grönländisch: sehr lange Wörter mit vielen „q“, z. B. „aqqusinersuaq“."
+   },
+   {
+    "id": "GL-veg",
+    "cat": "vegetation",
+    "text": "Keine Bäume, nur Fels, Moos und niedriges Gras."
    }
   ]
  },
@@ -1306,6 +1869,11 @@
     "id": "MQ-tropen",
     "cat": "landschaft",
     "text": "Tropisch grün, Bananenplantagen, Vulkanberg im Norden."
+   },
+   {
+    "id": "MQ-veg",
+    "cat": "vegetation",
+    "text": "Regenwald an den Bergen, Bananen- und Zuckerrohrplantagen."
    }
   ]
  },
@@ -1331,6 +1899,20 @@
     "id": "CO-spanisch",
     "cat": "schrift",
     "text": "Spanisch; Stoppschild „PARE“."
+   },
+   {
+    "id": "CO-veg",
+    "cat": "vegetation",
+    "text": "Kaffee- und Bananenplantagen an steilen Hängen, sehr hohe Wachspalmen, Regenwald."
+   },
+   {
+    "id": "CO-x-ec",
+    "cat": "verwechslung",
+    "text": "Gelbe Kennzeichen zeigen Kolumbien – in Ecuador und Peru sind sie weiß.",
+    "vs": [
+     "EC",
+     "PE"
+    ]
    }
   ]
  },
@@ -1351,6 +1933,11 @@
     "id": "EC-spanisch",
     "cat": "schrift",
     "text": "Spanisch; Stoppschild „PARE“."
+   },
+   {
+    "id": "EC-veg",
+    "cat": "vegetation",
+    "text": "Bananenplantagen an der Küste, im Hochland Eukalyptus, Felder und Páramo-Gras."
    }
   ]
  },
@@ -1371,6 +1958,19 @@
     "id": "PE-spanisch",
     "cat": "schrift",
     "text": "Spanisch; viele Mototaxis (dreirädrig)."
+   },
+   {
+    "id": "PE-veg",
+    "cat": "vegetation",
+    "text": "Küste fast ohne Pflanzen (Sand und Staub); in den Anden Eukalyptus und Büschelgras."
+   },
+   {
+    "id": "PE-x-bo",
+    "cat": "verwechslung",
+    "text": "Anders als Bolivien: Wüste an der Küste; Bolivien hat keine Küste.",
+    "vs": [
+     "BO"
+    ]
    }
   ]
  },
@@ -1391,6 +1991,11 @@
     "id": "BO-spanisch",
     "cat": "schrift",
     "text": "Spanische Schilder; Stoppschild „PARE“."
+   },
+   {
+    "id": "BO-veg",
+    "cat": "vegetation",
+    "text": "Altiplano mit gelbem Büschelgras (Ichu), kaum Bäume; im Tiefland Regenwald."
    }
   ]
  },
@@ -1411,6 +2016,19 @@
     "id": "CL-spanisch",
     "cat": "schrift",
     "text": "Spanisch; Stoppschild „PARE“."
+   },
+   {
+    "id": "CL-veg",
+    "cat": "vegetation",
+    "text": "Zentral Weinberge, Eukalyptus- und Kiefernplantagen; Norden Wüste, Süden Regenwald mit Araukarien."
+   },
+   {
+    "id": "CL-x-ar",
+    "cat": "verwechslung",
+    "text": "Anders als Argentinien: fast immer Berge sichtbar; Argentinien ist oft völlig flach.",
+    "vs": [
+     "AR"
+    ]
    }
   ]
  },
@@ -1436,6 +2054,19 @@
     "id": "AR-spanisch",
     "cat": "schrift",
     "text": "Spanisch; Stoppschild „PARE“."
+   },
+   {
+    "id": "AR-veg",
+    "cat": "vegetation",
+    "text": "Pampa-Gras, Eukalyptus-Windschutzreihen; im Norden Buschwald, in Patagonien karge Steppe."
+   },
+   {
+    "id": "AR-x-uy",
+    "cat": "verwechslung",
+    "text": "Anders als Uruguay: oft noch flacher und weiter, größere Entfernungen.",
+    "vs": [
+     "UY"
+    ]
    }
   ]
  },
@@ -1456,6 +2087,11 @@
     "id": "UY-gras",
     "cat": "landschaft",
     "text": "Sanfte Graslandschaft, Eukalyptusreihen, wenige Hügel."
+   },
+   {
+    "id": "UY-veg",
+    "cat": "vegetation",
+    "text": "Grasland mit Eukalyptus- und Kiefernplantagen, im Osten Butia-Palmen."
    }
   ]
  },
@@ -1481,6 +2117,21 @@
     "id": "BR-rot",
     "cat": "landschaft",
     "text": "Rote Erde, tropische Vegetation, Betonmasten."
+   },
+   {
+    "id": "BR-veg",
+    "cat": "vegetation",
+    "text": "Rote Erde, Regenwald, Bananen, Zuckerrohr, Eukalyptus-Plantagen; im Süden Araukarien."
+   },
+   {
+    "id": "BR-x-es",
+    "cat": "verwechslung",
+    "text": "Portugiesisch („rua“, „ão“) statt Spanisch – unterscheidet Brasilien von allen Nachbarn.",
+    "vs": [
+     "AR",
+     "UY",
+     "CO"
+    ]
    }
   ]
  },
@@ -1506,6 +2157,19 @@
     "id": "AU-weiss",
     "cat": "poller",
     "text": "Weiße Leitpfosten mit rotem Reflektor."
+   },
+   {
+    "id": "AU-veg",
+    "cat": "vegetation",
+    "text": "Eukalyptus mit hellen, glatten Stämmen, Spinifex-Gras, rote Erde."
+   },
+   {
+    "id": "AU-x-nz",
+    "cat": "verwechslung",
+    "text": "Anders als Neuseeland: Eukalyptus und rote Erde statt Farnbäumen und saftigen Weiden.",
+    "vs": [
+     "NZ"
+    ]
    }
   ]
  },
@@ -1531,6 +2195,11 @@
     "id": "NZ-gelb",
     "cat": "schilder",
     "text": "Gelbe rautenförmige Warnschilder wie in Australien."
+   },
+   {
+    "id": "NZ-veg",
+    "cat": "vegetation",
+    "text": "Baumfarne, Neuseelandflachs (schwertartige Blätter), Kiefernplantagen, sattgrüne Weiden."
    }
   ]
  },
@@ -1551,6 +2220,19 @@
     "id": "GU-tropen",
     "cat": "landschaft",
     "text": "Palmen, flache Betonhäuser (taifunsicher)."
+   },
+   {
+    "id": "GU-veg",
+    "cat": "vegetation",
+    "text": "Kokospalmen, dichter Buschwald, Flammenbäume."
+   },
+   {
+    "id": "GU-x-mp",
+    "cat": "verwechslung",
+    "text": "Sehr ähnlich wie Nördliche Marianen – Guam ist größer und hat mehr Verkehr.",
+    "vs": [
+     "MP"
+    ]
    }
   ]
  },
@@ -1571,6 +2253,11 @@
     "id": "MP-tropen",
     "cat": "landschaft",
     "text": "Palmen, Betonhäuser, viele Schilder auch auf Japanisch/Koreanisch."
+   },
+   {
+    "id": "MP-veg",
+    "cat": "vegetation",
+    "text": "Kokospalmen, Flammenbäume, dichter Busch."
    }
   ]
  },
@@ -1591,6 +2278,11 @@
     "id": "AS-us",
     "cat": "schilder",
     "text": "US-Schilder, Ortsnamen auf Samoanisch."
+   },
+   {
+    "id": "AS-veg",
+    "cat": "vegetation",
+    "text": "Regenwald an steilen Hängen, Kokospalmen, Bananen."
    }
   ]
  },
@@ -1621,6 +2313,20 @@
     "id": "JP-kz",
     "cat": "kennzeichen",
     "text": "Kleine Kennzeichen; Kleinstwagen („Kei-Cars“) mit gelben Kennzeichen."
+   },
+   {
+    "id": "JP-veg",
+    "cat": "vegetation",
+    "text": "Bambus, Zedern (Sugi) in dichten Reihen an Hängen, Reisfelder bis an die Häuser."
+   },
+   {
+    "id": "JP-x-kr",
+    "cat": "verwechslung",
+    "text": "Anders als Südkorea/Taiwan: Linksverkehr und Kana-Schrift.",
+    "vs": [
+     "KR",
+     "TW"
+    ]
    }
   ]
  },
@@ -1641,6 +2347,19 @@
     "id": "KR-hochhaus",
     "cat": "landschaft",
     "text": "Gleich aussehende nummerierte Wohnhochhäuser, dazwischen bewaldete Hügel."
+   },
+   {
+    "id": "KR-veg",
+    "cat": "vegetation",
+    "text": "Kiefern auf Hügeln, Reisfelder, weiß gewölbte Gewächshäuser."
+   },
+   {
+    "id": "KR-x-jp",
+    "cat": "verwechslung",
+    "text": "Anders als Japan: Rechtsverkehr und runde Hangul-Zeichen.",
+    "vs": [
+     "JP"
+    ]
    }
   ]
  },
@@ -1661,6 +2380,11 @@
     "id": "TW-roller",
     "cat": "landschaft",
     "text": "Sehr viele Motorroller, Häuser mit Arkaden im Erdgeschoss, grüne Berge."
+   },
+   {
+    "id": "TW-veg",
+    "cat": "vegetation",
+    "text": "Bambus, dünne Betelnusspalmen, Reisfelder, dichter Bergwald."
    }
   ]
  },
@@ -1681,6 +2405,11 @@
     "id": "HK-dicht",
     "cat": "landschaft",
     "text": "Extrem dichte Hochhäuser, Doppeldeckerbusse, steile grüne Hügel."
+   },
+   {
+    "id": "HK-veg",
+    "cat": "vegetation",
+    "text": "Dichter subtropischer Wald an steilen Hängen, Banyanbäume."
    }
   ]
  },
@@ -1701,6 +2430,11 @@
     "id": "MO-dicht",
     "cat": "landschaft",
     "text": "Dichte Stadt, Kasinos, portugiesische Kolonialbauten."
+   },
+   {
+    "id": "MO-veg",
+    "cat": "vegetation",
+    "text": "Kaum Natur; Banyanbäume in Parks und an Straßen."
    }
   ]
  },
@@ -1726,6 +2460,20 @@
     "id": "PH-kabel",
     "cat": "masten",
     "text": "Betonmasten mit dichtem Kabelgewirr."
+   },
+   {
+    "id": "PH-veg",
+    "cat": "vegetation",
+    "text": "Kokospalmen überall, Reisfelder, Bananen, Wasserbüffel."
+   },
+   {
+    "id": "PH-x-id",
+    "cat": "verwechslung",
+    "text": "Anders als Indonesien/Malaysia: Rechtsverkehr und Jeepneys.",
+    "vs": [
+     "ID",
+     "MY"
+    ]
    }
   ]
  },
@@ -1751,6 +2499,20 @@
     "id": "TH-kz",
     "cat": "kennzeichen",
     "text": "Weiße Kennzeichen mit Thai-Schrift und Provinzname."
+   },
+   {
+    "id": "TH-veg",
+    "cat": "vegetation",
+    "text": "Reisfelder, Zuckerrohr, Eukalyptus; im Süden Kautschukplantagen."
+   },
+   {
+    "id": "TH-x-kh",
+    "cat": "verwechslung",
+    "text": "Anders als Kambodscha/Laos: Linksverkehr.",
+    "vs": [
+     "KH",
+     "LA"
+    ]
    }
   ]
  },
@@ -1771,6 +2533,11 @@
     "id": "KH-stelzen",
     "cat": "landschaft",
     "text": "Flach, rote Erde, Stelzenhäuser aus Holz, hohe Zuckerpalmen."
+   },
+   {
+    "id": "KH-veg",
+    "cat": "vegetation",
+    "text": "Einzelne Zuckerpalmen mit runder Krone, Reisfelder, rote Erde."
    }
   ]
  },
@@ -1791,6 +2558,11 @@
     "id": "LA-berge",
     "cat": "landschaft",
     "text": "Bergig und grün, Holzhäuser, wenig Verkehr."
+   },
+   {
+    "id": "LA-veg",
+    "cat": "vegetation",
+    "text": "Bergiger Sekundärwald, Teak, Reis in den Tälern."
    }
   ]
  },
@@ -1816,6 +2588,19 @@
     "id": "MY-palmoel",
     "cat": "landschaft",
     "text": "Endlose Ölpalmen-Plantagen."
+   },
+   {
+    "id": "MY-veg",
+    "cat": "vegetation",
+    "text": "Ölpalmen-Plantagen in Reih und Glied, Kautschuk, Regenwald."
+   },
+   {
+    "id": "MY-x-id",
+    "cat": "verwechslung",
+    "text": "Anders als Indonesien: meist breitere, sehr gut ausgebaute Straßen und endlose Ölpalmen-Plantagen.",
+    "vs": [
+     "ID"
+    ]
    }
   ]
  },
@@ -1836,6 +2621,11 @@
     "id": "SG-englisch",
     "cat": "schrift",
     "text": "Schilder auf Englisch, Straßennamen oft malaiisch („Jalan“)."
+   },
+   {
+    "id": "SG-veg",
+    "cat": "vegetation",
+    "text": "Große gepflegte Tropenbäume (Regenbäume) entlang der Straßen, viele Parks."
    }
   ]
  },
@@ -1856,6 +2646,11 @@
     "id": "ID-roller",
     "cat": "landschaft",
     "text": "Sehr viele Roller, Reisfelder, auf Bali Tempeltore aus Stein."
+   },
+   {
+    "id": "ID-veg",
+    "cat": "vegetation",
+    "text": "Reisterrassen, Kokospalmen, Bananen; Ölpalmen auf Sumatra/Borneo, Teak auf Java."
    }
   ]
  },
@@ -1876,6 +2671,20 @@
     "id": "IN-verkehr",
     "cat": "landschaft",
     "text": "Dichter Verkehr mit Rikschas, Kühen und bunten Lkws."
+   },
+   {
+    "id": "IN-veg",
+    "cat": "vegetation",
+    "text": "Neem- und Banyanbäume, Felder mit Weizen oder Reis; im Süden Kokospalmen."
+   },
+   {
+    "id": "IN-x-bd",
+    "cat": "verwechslung",
+    "text": "Anders als Bangladesch: viel mehr Lkws, Kühe und Devanagari statt Bengali.",
+    "vs": [
+     "BD",
+     "LK"
+    ]
    }
   ]
  },
@@ -1896,6 +2705,11 @@
     "id": "LK-tropen",
     "cat": "landschaft",
     "text": "Tropisch grün, Tuk-Tuks, Teeplantagen im Hochland."
+   },
+   {
+    "id": "LK-veg",
+    "cat": "vegetation",
+    "text": "Kokospalmen, Teeplantagen im Hochland, Reisfelder."
    }
   ]
  },
@@ -1916,6 +2730,11 @@
     "id": "BD-flach",
     "cat": "landschaft",
     "text": "Sehr flach, viel Wasser, Fahrradrikschas."
+   },
+   {
+    "id": "BD-veg",
+    "cat": "vegetation",
+    "text": "Reisfelder, Bananen, Bambus, überall Wasser."
    }
   ]
  },
@@ -1936,6 +2755,11 @@
     "id": "BT-himalaya",
     "cat": "landschaft",
     "text": "Steile Himalaya-Täler, bemalte traditionelle Häuser, Gebetsfahnen."
+   },
+   {
+    "id": "BT-veg",
+    "cat": "vegetation",
+    "text": "Kiefern- und Rhododendronwald an sehr steilen Hängen."
    }
   ]
  },
@@ -1956,6 +2780,11 @@
     "id": "MN-steppe",
     "cat": "landschaft",
     "text": "Endlose baumlose Steppe, weiße Jurten."
+   },
+   {
+    "id": "MN-veg",
+    "cat": "vegetation",
+    "text": "Grüne oder gelbe Steppe ohne Bäume; im Norden Lärchenwälder."
    }
   ]
  },
@@ -1976,6 +2805,19 @@
     "id": "KG-berge",
     "cat": "landschaft",
     "text": "Hohe Berge, Weiden mit Pferden, Pappelreihen."
+   },
+   {
+    "id": "KG-veg",
+    "cat": "vegetation",
+    "text": "Bergwiesen, Pappelreihen an den Straßen, Wacholder, kahle Berge."
+   },
+   {
+    "id": "KG-x-kz",
+    "cat": "verwechslung",
+    "text": "Anders als Kasachstan: fast immer hohe Berge im Bild.",
+    "vs": [
+     "KZ"
+    ]
    }
   ]
  },
@@ -1996,6 +2838,11 @@
     "id": "KZ-steppe",
     "cat": "landschaft",
     "text": "Flache, trockene Steppe, sehr gerade Straßen."
+   },
+   {
+    "id": "KZ-veg",
+    "cat": "vegetation",
+    "text": "Flache Steppe mit trockenem Gras, im Norden Birkenwäldchen."
    }
   ]
  },
@@ -2021,6 +2868,19 @@
     "id": "IL-bordstein",
     "cat": "schilder",
     "text": "Bordsteine bemalt: rot-weiß (Halteverbot) oder blau-weiß (Parken)."
+   },
+   {
+    "id": "IL-veg",
+    "cat": "vegetation",
+    "text": "Olivenbäume, Zypressen, Dattelpalmen; im Süden Negev-Wüste."
+   },
+   {
+    "id": "IL-x-jo",
+    "cat": "verwechslung",
+    "text": "Anders als Jordanien: gelbe Kennzeichen und hebräische Schrift.",
+    "vs": [
+     "JO"
+    ]
    }
   ]
  },
@@ -2041,6 +2901,11 @@
     "id": "JO-stein",
     "cat": "landschaft",
     "text": "Sandfarbene Würfelhäuser aus Stein, Wüste und karge Hügel."
+   },
+   {
+    "id": "JO-veg",
+    "cat": "vegetation",
+    "text": "Wüste und karge Hügel, im Norden Olivenhaine."
    }
   ]
  },
@@ -2061,6 +2926,19 @@
     "id": "AE-wueste",
     "cat": "landschaft",
     "text": "Sandwüste, breite moderne Straßen, Palmen am Straßenrand."
+   },
+   {
+    "id": "AE-veg",
+    "cat": "vegetation",
+    "text": "Sand, Dattelpalmen und bewässerte Grünstreifen entlang der Straßen."
+   },
+   {
+    "id": "AE-x-qa",
+    "cat": "verwechslung",
+    "text": "Anders als Katar: mehr Hochhäuser und rote Sanddünen.",
+    "vs": [
+     "QA"
+    ]
    }
   ]
  },
@@ -2081,6 +2959,11 @@
     "id": "QA-flach",
     "cat": "landschaft",
     "text": "Völlig flache Wüste, moderne Bauten, viele Baustellen."
+   },
+   {
+    "id": "QA-veg",
+    "cat": "vegetation",
+    "text": "Flache Sandwüste, kaum Pflanzen außer bewässerten Streifen."
    }
   ]
  },
@@ -2101,6 +2984,11 @@
     "id": "OM-berge",
     "cat": "landschaft",
     "text": "Kahle, dunkle Felsberge, weiße flache Häuser."
+   },
+   {
+    "id": "OM-veg",
+    "cat": "vegetation",
+    "text": "Dattelpalmen-Oasen, Akazien in trockenen Tälern."
    }
   ]
  },
@@ -2121,6 +3009,11 @@
     "id": "LB-dicht",
     "cat": "landschaft",
     "text": "Dicht bebaute Hänge zwischen Meer und Bergen."
+   },
+   {
+    "id": "LB-veg",
+    "cat": "vegetation",
+    "text": "Pinien, Olivenbäume, terrassierte Hänge."
    }
   ]
  },
@@ -2146,6 +3039,20 @@
     "id": "ZA-stop",
     "cat": "schilder",
     "text": "Viele Kreuzungen mit Stopp in alle Richtungen („4-way stop“)."
+   },
+   {
+    "id": "ZA-veg",
+    "cat": "vegetation",
+    "text": "Grasland (Highveld), Savanne mit Akazien, Eukalyptus- und Kiefernplantagen; am Kap Fynbos-Büsche."
+   },
+   {
+    "id": "ZA-x-bw",
+    "cat": "verwechslung",
+    "text": "Anders als Botswana/Namibia: viel mehr Zäune, Mauern und dichter besiedelt.",
+    "vs": [
+     "BW",
+     "NA"
+    ]
    }
   ]
  },
@@ -2166,6 +3073,11 @@
     "id": "LS-sesotho",
     "cat": "schrift",
     "text": "Englisch und Sesotho auf Schildern."
+   },
+   {
+    "id": "LS-veg",
+    "cat": "vegetation",
+    "text": "Hochland-Gras, fast keine Bäume außer Pappeln und Weiden in Tälern."
    }
   ]
  },
@@ -2186,6 +3098,11 @@
     "id": "SZ-englisch",
     "cat": "schrift",
     "text": "Englische Schilder ähnlich wie in Südafrika."
+   },
+   {
+    "id": "SZ-veg",
+    "cat": "vegetation",
+    "text": "Grasland, Kiefern- und Eukalyptusplantagen, Zuckerrohr."
    }
   ]
  },
@@ -2206,6 +3123,11 @@
     "id": "BW-englisch",
     "cat": "schrift",
     "text": "Englische Schilder."
+   },
+   {
+    "id": "BW-veg",
+    "cat": "vegetation",
+    "text": "Trockene Dornbusch-Savanne mit Akazien und Mopane, heller Sandboden."
    }
   ]
  },
@@ -2226,6 +3148,19 @@
     "id": "NA-deutsch",
     "cat": "schrift",
     "text": "Viele deutsche Orts- und Straßennamen (z. B. Swakopmund, Lüderitz)."
+   },
+   {
+    "id": "NA-veg",
+    "cat": "vegetation",
+    "text": "Kaum Vegetation, vereinzelte Akazien und Dornbüsche auf Kies und Sand."
+   },
+   {
+    "id": "NA-x-bw",
+    "cat": "verwechslung",
+    "text": "Anders als Botswana: trockener, bergiger, mehr Schotterstraßen.",
+    "vs": [
+     "BW"
+    ]
    }
   ]
  },
@@ -2246,6 +3181,11 @@
     "id": "SN-sahel",
     "cat": "landschaft",
     "text": "Sandiger Boden, Baobab-Bäume, flache Landschaft."
+   },
+   {
+    "id": "SN-veg",
+    "cat": "vegetation",
+    "text": "Baobabs, trockenes Gras auf sandigem Boden; im Süden grüner."
    }
   ]
  },
@@ -2266,6 +3206,19 @@
     "id": "GH-rot",
     "cat": "landschaft",
     "text": "Rote Erde, tropisches Grün."
+   },
+   {
+    "id": "GH-veg",
+    "cat": "vegetation",
+    "text": "Rote Erde, einzelne Ölpalmen, Bananen, Kakaobäume, hohes Elefantengras."
+   },
+   {
+    "id": "GH-x-ng",
+    "cat": "verwechslung",
+    "text": "Anders als Nigeria: ruhigerer Verkehr, weniger Gedränge.",
+    "vs": [
+     "NG"
+    ]
    }
   ]
  },
@@ -2286,6 +3239,11 @@
     "id": "NG-dicht",
     "cat": "landschaft",
     "text": "Volle Straßen, gelbe Kleinbusse und Tuk-Tuks in Lagos."
+   },
+   {
+    "id": "NG-veg",
+    "cat": "vegetation",
+    "text": "Rote Erde, Ölpalmen, im Norden trockenes Grasland."
    }
   ]
  },
@@ -2311,6 +3269,19 @@
     "id": "KE-swahili",
     "cat": "schrift",
     "text": "Englisch und Swahili."
+   },
+   {
+    "id": "KE-veg",
+    "cat": "vegetation",
+    "text": "Rote Erde, Akazien in der Savanne, im Hochland Teeplantagen und Eukalyptus."
+   },
+   {
+    "id": "KE-x-ug",
+    "cat": "verwechslung",
+    "text": "Anders als Uganda: Schnorchel am Google-Auto, oft trockener.",
+    "vs": [
+     "UG"
+    ]
    }
   ]
  },
@@ -2331,6 +3302,11 @@
     "id": "UG-englisch",
     "cat": "schrift",
     "text": "Englische Schilder."
+   },
+   {
+    "id": "UG-veg",
+    "cat": "vegetation",
+    "text": "Bananenstauden (Kochbananen) überall, rote Erde, sehr grün."
    }
   ]
  },
@@ -2351,6 +3327,20 @@
     "id": "RW-kinyarwanda",
     "cat": "schrift",
     "text": "Kinyarwanda, Englisch und Französisch."
+   },
+   {
+    "id": "RW-veg",
+    "cat": "vegetation",
+    "text": "Bananen, Eukalyptus, terrassierte grüne Hügel."
+   },
+   {
+    "id": "RW-x-ug",
+    "cat": "verwechslung",
+    "text": "Anders als Uganda/Kenia: Rechtsverkehr.",
+    "vs": [
+     "UG",
+     "KE"
+    ]
    }
   ]
  },
@@ -2371,6 +3361,11 @@
     "id": "TN-oliven",
     "cat": "landschaft",
     "text": "Olivenhaine, weiße Häuser mit blauen Türen und Fenstern."
+   },
+   {
+    "id": "TN-veg",
+    "cat": "vegetation",
+    "text": "Olivenbäume in langen Reihen, Feigenkakteen; im Süden trockene Steppe."
    }
   ]
  },
@@ -2391,6 +3386,11 @@
     "id": "RE-vulkan",
     "cat": "landschaft",
     "text": "Steile Vulkaninsel, Zuckerrohrfelder."
+   },
+   {
+    "id": "RE-veg",
+    "cat": "vegetation",
+    "text": "Zuckerrohrfelder, tropischer Wald an steilen Vulkanhängen."
    }
   ]
  }

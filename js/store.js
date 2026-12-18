@@ -1,7 +1,7 @@
 // Alle Spielerdaten im localStorage (oder einem injizierten Speicher).
 const KEY = "geolernen.v1";
 const VERSION = 1;
-const empty = () => ({ version: VERSION, guesses: [], lehrbuch: [], hintReports: [] });
+const empty = () => ({ version: VERSION, guesses: [], lehrbuch: [], hintReports: [], read: [] });
 
 function valid(d) {
   return d && d.version === VERSION && Array.isArray(d.guesses) && Array.isArray(d.lehrbuch) && Array.isArray(d.hintReports);
@@ -15,6 +15,7 @@ export function createStore(storage = globalThis.localStorage) {
     data = null;
   }
   if (!valid(data)) data = empty();
+  if (!Array.isArray(data.read)) data.read = [];
   const save = () => storage.setItem(KEY, JSON.stringify(data));
 
   function statsFrom(list) {
@@ -75,6 +76,14 @@ export function createStore(storage = globalThis.localStorage) {
     hintReports() {
       return [...data.hintReports];
     },
+    setChapterRead(id, read) {
+      data.read = data.read.filter((x) => x !== id);
+      if (read) data.read.push(id);
+      save();
+    },
+    isChapterRead(id) {
+      return data.read.includes(id);
+    },
     exportJson() {
       return JSON.stringify(data, null, 1);
     },
@@ -87,6 +96,7 @@ export function createStore(storage = globalThis.localStorage) {
       }
       if (!valid(d)) return { ok: false, error: "Die Datei passt nicht zu dieser Version der Seite." };
       data = d;
+      if (!Array.isArray(data.read)) data.read = [];
       save();
       return { ok: true };
     },

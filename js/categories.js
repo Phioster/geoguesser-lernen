@@ -6,5 +6,7 @@ export const CATEGORIES = {
   schilder: "Schilder & Markierungen",
   kennzeichen: "Nummernschilder",
   kamera: "Google-Auto & Kamera",
-  landschaft: "Landschaft & Vegetation",
+  landschaft: "Landschaft & Bauweise",
+  vegetation: "Vegetation & Boden",
+  verwechslung: "Verwechslungsgefahr",
 };
