@@ -1,4 +1,4 @@
-R = "Rechtsverkehr."
+R = "Rechtsverkehr – Autos fahren rechts."
 L = "Linksverkehr – eines der wenigen Länder Europas."
 H = {
  "AD": ("Andorra", [

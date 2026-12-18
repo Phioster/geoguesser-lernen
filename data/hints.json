@@ -5,7 +5,7 @@
    {
     "id": "AD-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "AD-katalanisch",
@@ -25,7 +25,7 @@
    {
     "id": "AL-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "AL-ee",
@@ -50,7 +50,7 @@
    {
     "id": "AT-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "AT-kz",
@@ -75,7 +75,7 @@
    {
     "id": "BE-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "BE-kz",
@@ -100,7 +100,7 @@
    {
     "id": "BG-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "BG-kyrillisch",
@@ -125,7 +125,7 @@
    {
     "id": "CH-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "CH-ortstafel",
@@ -150,7 +150,7 @@
    {
     "id": "CZ-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "CZ-hacek",
@@ -175,7 +175,7 @@
    {
     "id": "DE-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "DE-leitpfosten",
@@ -205,7 +205,7 @@
    {
     "id": "DK-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "DK-ae",
@@ -230,7 +230,7 @@
    {
     "id": "EE-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "EE-o",
@@ -255,7 +255,7 @@
    {
     "id": "ES-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "ES-n",
@@ -280,7 +280,7 @@
    {
     "id": "FI-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "FI-linien",
@@ -305,7 +305,7 @@
    {
     "id": "FO-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "FO-faeroeisch",
@@ -325,7 +325,7 @@
    {
     "id": "FR-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "FR-kz",
@@ -380,7 +380,7 @@
    {
     "id": "GR-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "GR-griechisch",
@@ -405,7 +405,7 @@
    {
     "id": "HR-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "HR-kroatisch",
@@ -430,7 +430,7 @@
    {
     "id": "HU-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "HU-ungarisch",
@@ -500,7 +500,7 @@
    {
     "id": "IS-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "IS-thorn",
@@ -520,7 +520,7 @@
    {
     "id": "IT-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "IT-kz",
@@ -565,7 +565,7 @@
    {
     "id": "LI-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "LI-kz",
@@ -585,7 +585,7 @@
    {
     "id": "LT-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "LT-litauisch",
@@ -610,7 +610,7 @@
    {
     "id": "LU-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "LU-kz",
@@ -635,7 +635,7 @@
    {
     "id": "LV-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "LV-lettisch",
@@ -660,7 +660,7 @@
    {
     "id": "MC-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "MC-stadt",
@@ -680,7 +680,7 @@
    {
     "id": "ME-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "ME-latein",
@@ -700,7 +700,7 @@
    {
     "id": "MK-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "MK-kyrillisch",
@@ -740,7 +740,7 @@
    {
     "id": "NL-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "NL-kz",
@@ -770,7 +770,7 @@
    {
     "id": "NO-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "NO-linien",
@@ -795,7 +795,7 @@
    {
     "id": "PL-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "PL-rot",
@@ -825,7 +825,7 @@
    {
     "id": "PT-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "PT-kz",
@@ -850,7 +850,7 @@
    {
     "id": "RO-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "RO-rumaen",
@@ -875,7 +875,7 @@
    {
     "id": "RS-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "RS-beide",
@@ -895,7 +895,7 @@
    {
     "id": "RU-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "RU-kyrillisch",
@@ -920,7 +920,7 @@
    {
     "id": "SE-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "SE-schwed",
@@ -945,7 +945,7 @@
    {
     "id": "SI-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "SI-slow",
@@ -965,7 +965,7 @@
    {
     "id": "SK-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "SK-slowak",
@@ -985,7 +985,7 @@
    {
     "id": "SM-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "SM-berg",
@@ -1005,7 +1005,7 @@
    {
     "id": "TR-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "TR-tuerk",
@@ -1030,7 +1030,7 @@
    {
     "id": "UA-seite",
     "cat": "fahrseite",
-    "text": "Rechtsverkehr."
+    "text": "Rechtsverkehr – Autos fahren rechts."
    },
    {
     "id": "UA-kyrillisch",
