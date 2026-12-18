@@ -1593,5 +1593,805 @@
     "text": "US-Schilder, Ortsnamen auf Samoanisch."
    }
   ]
+ },
+ "JP": {
+  "name": "Japan",
+  "items": [
+   {
+    "id": "JP-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "JP-gelbschwarz",
+    "cat": "masten",
+    "text": "Betonmasten, unten oft mit gelb-schwarz gestreiftem Schutzmantel; dichte Kabelgewirre."
+   },
+   {
+    "id": "JP-japanisch",
+    "cat": "schrift",
+    "text": "Kanji plus runde Hiragana und eckige Katakana – Kana gibt es nur in Japan."
+   },
+   {
+    "id": "JP-spiegel",
+    "cat": "schilder",
+    "text": "Orange Verkehrsspiegel an fast jeder engen Kreuzung."
+   },
+   {
+    "id": "JP-kz",
+    "cat": "kennzeichen",
+    "text": "Kleine Kennzeichen; Kleinstwagen („Kei-Cars“) mit gelben Kennzeichen."
+   }
+  ]
+ },
+ "KR": {
+  "name": "Südkorea",
+  "items": [
+   {
+    "id": "KR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "KR-hangul",
+    "cat": "schrift",
+    "text": "Hangul: Zeichen aus Kreisen und Strichen in kleinen Blöcken."
+   },
+   {
+    "id": "KR-hochhaus",
+    "cat": "landschaft",
+    "text": "Gleich aussehende nummerierte Wohnhochhäuser, dazwischen bewaldete Hügel."
+   }
+  ]
+ },
+ "TW": {
+  "name": "Taiwan",
+  "items": [
+   {
+    "id": "TW-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "TW-chinesisch",
+    "cat": "schrift",
+    "text": "Traditionelle chinesische Zeichen, Straßennamen auch in Lateinschrift."
+   },
+   {
+    "id": "TW-roller",
+    "cat": "landschaft",
+    "text": "Sehr viele Motorroller, Häuser mit Arkaden im Erdgeschoss, grüne Berge."
+   }
+  ]
+ },
+ "HK": {
+  "name": "Hongkong",
+  "items": [
+   {
+    "id": "HK-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "HK-zweisprachig",
+    "cat": "schrift",
+    "text": "Englisch und traditionelles Chinesisch auf allen Schildern."
+   },
+   {
+    "id": "HK-dicht",
+    "cat": "landschaft",
+    "text": "Extrem dichte Hochhäuser, Doppeldeckerbusse, steile grüne Hügel."
+   }
+  ]
+ },
+ "MO": {
+  "name": "Macau",
+  "items": [
+   {
+    "id": "MO-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "MO-azulejo",
+    "cat": "schilder",
+    "text": "Straßenschilder aus blau-weißen Fliesen auf Portugiesisch und Chinesisch („Rua“, „Avenida“)."
+   },
+   {
+    "id": "MO-dicht",
+    "cat": "landschaft",
+    "text": "Dichte Stadt, Kasinos, portugiesische Kolonialbauten."
+   }
+  ]
+ },
+ "PH": {
+  "name": "Philippinen",
+  "items": [
+   {
+    "id": "PH-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "PH-jeepney",
+    "cat": "landschaft",
+    "text": "Bunte Jeepneys und Tricycles (Motorrad mit Beiwagen)."
+   },
+   {
+    "id": "PH-englisch",
+    "cat": "schrift",
+    "text": "Schilder meist Englisch, viele Werbeschilder auf Filipino."
+   },
+   {
+    "id": "PH-kabel",
+    "cat": "masten",
+    "text": "Betonmasten mit dichtem Kabelgewirr."
+   }
+  ]
+ },
+ "TH": {
+  "name": "Thailand",
+  "items": [
+   {
+    "id": "TH-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "TH-thai",
+    "cat": "schrift",
+    "text": "Thai-Schrift mit kleinen Schleifen an den Buchstaben."
+   },
+   {
+    "id": "TH-beton",
+    "cat": "masten",
+    "text": "Betonmasten mit sehr vielen Kabeln."
+   },
+   {
+    "id": "TH-kz",
+    "cat": "kennzeichen",
+    "text": "Weiße Kennzeichen mit Thai-Schrift und Provinzname."
+   }
+  ]
+ },
+ "KH": {
+  "name": "Kambodscha",
+  "items": [
+   {
+    "id": "KH-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "KH-khmer",
+    "cat": "schrift",
+    "text": "Khmer-Schrift – eckiger und verschnörkelter als Thai."
+   },
+   {
+    "id": "KH-stelzen",
+    "cat": "landschaft",
+    "text": "Flach, rote Erde, Stelzenhäuser aus Holz, hohe Zuckerpalmen."
+   }
+  ]
+ },
+ "LA": {
+  "name": "Laos",
+  "items": [
+   {
+    "id": "LA-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "LA-lao",
+    "cat": "schrift",
+    "text": "Laotische Schrift – ähnlich Thai, aber runder und mit weniger Schleifen."
+   },
+   {
+    "id": "LA-berge",
+    "cat": "landschaft",
+    "text": "Bergig und grün, Holzhäuser, wenig Verkehr."
+   }
+  ]
+ },
+ "MY": {
+  "name": "Malaysia",
+  "items": [
+   {
+    "id": "MY-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "MY-malaiisch",
+    "cat": "schrift",
+    "text": "Malaiisch: „Jalan“ (Jln.) heißt Straße."
+   },
+   {
+    "id": "MY-kz",
+    "cat": "kennzeichen",
+    "text": "Schwarze Kennzeichen mit weißer Schrift."
+   },
+   {
+    "id": "MY-palmoel",
+    "cat": "landschaft",
+    "text": "Endlose Ölpalmen-Plantagen."
+   }
+  ]
+ },
+ "SG": {
+  "name": "Singapur",
+  "items": [
+   {
+    "id": "SG-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "SG-stadt",
+    "cat": "landschaft",
+    "text": "Sehr saubere, grüne Großstadt mit Hochhäusern."
+   },
+   {
+    "id": "SG-englisch",
+    "cat": "schrift",
+    "text": "Schilder auf Englisch, Straßennamen oft malaiisch („Jalan“)."
+   }
+  ]
+ },
+ "ID": {
+  "name": "Indonesien",
+  "items": [
+   {
+    "id": "ID-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "ID-indonesisch",
+    "cat": "schrift",
+    "text": "Indonesisch: „Jalan“ (Jl.), „Gang“, „Desa“."
+   },
+   {
+    "id": "ID-roller",
+    "cat": "landschaft",
+    "text": "Sehr viele Roller, Reisfelder, auf Bali Tempeltore aus Stein."
+   }
+  ]
+ },
+ "IN": {
+  "name": "Indien",
+  "items": [
+   {
+    "id": "IN-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "IN-devanagari",
+    "cat": "schrift",
+    "text": "Devanagari (Strich oben über den Buchstaben) oder andere indische Schriften, dazu Englisch."
+   },
+   {
+    "id": "IN-verkehr",
+    "cat": "landschaft",
+    "text": "Dichter Verkehr mit Rikschas, Kühen und bunten Lkws."
+   }
+  ]
+ },
+ "LK": {
+  "name": "Sri Lanka",
+  "items": [
+   {
+    "id": "LK-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "LK-singhalesisch",
+    "cat": "schrift",
+    "text": "Singhalesisch – sehr runde, kringelige Buchstaben – plus Tamil und Englisch."
+   },
+   {
+    "id": "LK-tropen",
+    "cat": "landschaft",
+    "text": "Tropisch grün, Tuk-Tuks, Teeplantagen im Hochland."
+   }
+  ]
+ },
+ "BD": {
+  "name": "Bangladesch",
+  "items": [
+   {
+    "id": "BD-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "BD-bengali",
+    "cat": "schrift",
+    "text": "Bengalische Schrift mit durchgehendem Strich oben."
+   },
+   {
+    "id": "BD-flach",
+    "cat": "landschaft",
+    "text": "Sehr flach, viel Wasser, Fahrradrikschas."
+   }
+  ]
+ },
+ "BT": {
+  "name": "Bhutan",
+  "items": [
+   {
+    "id": "BT-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "BT-dzongkha",
+    "cat": "schrift",
+    "text": "Tibetisch aussehende Dzongkha-Schrift, dazu Englisch."
+   },
+   {
+    "id": "BT-himalaya",
+    "cat": "landschaft",
+    "text": "Steile Himalaya-Täler, bemalte traditionelle Häuser, Gebetsfahnen."
+   }
+  ]
+ },
+ "MN": {
+  "name": "Mongolei",
+  "items": [
+   {
+    "id": "MN-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "MN-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit „ө“ und „ү“."
+   },
+   {
+    "id": "MN-steppe",
+    "cat": "landschaft",
+    "text": "Endlose baumlose Steppe, weiße Jurten."
+   }
+  ]
+ },
+ "KG": {
+  "name": "Kirgisistan",
+  "items": [
+   {
+    "id": "KG-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "KG-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit „ң“, „ө“, „ү“."
+   },
+   {
+    "id": "KG-berge",
+    "cat": "landschaft",
+    "text": "Hohe Berge, Weiden mit Pferden, Pappelreihen."
+   }
+  ]
+ },
+ "KZ": {
+  "name": "Kasachstan",
+  "items": [
+   {
+    "id": "KZ-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "KZ-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit vielen Sonderzeichen wie „ә“, „қ“, „ғ“, „ұ“, „і“."
+   },
+   {
+    "id": "KZ-steppe",
+    "cat": "landschaft",
+    "text": "Flache, trockene Steppe, sehr gerade Straßen."
+   }
+  ]
+ },
+ "IL": {
+  "name": "Israel",
+  "items": [
+   {
+    "id": "IL-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "IL-kz",
+    "cat": "kennzeichen",
+    "text": "Gelbe Kennzeichen."
+   },
+   {
+    "id": "IL-drei",
+    "cat": "schrift",
+    "text": "Schilder auf Hebräisch, Arabisch und Englisch."
+   },
+   {
+    "id": "IL-bordstein",
+    "cat": "schilder",
+    "text": "Bordsteine bemalt: rot-weiß (Halteverbot) oder blau-weiß (Parken)."
+   }
+  ]
+ },
+ "JO": {
+  "name": "Jordanien",
+  "items": [
+   {
+    "id": "JO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "JO-arabisch",
+    "cat": "schrift",
+    "text": "Arabisch und Englisch auf Schildern."
+   },
+   {
+    "id": "JO-stein",
+    "cat": "landschaft",
+    "text": "Sandfarbene Würfelhäuser aus Stein, Wüste und karge Hügel."
+   }
+  ]
+ },
+ "AE": {
+  "name": "Vereinigte Arabische Emirate",
+  "items": [
+   {
+    "id": "AE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "AE-arabisch",
+    "cat": "schrift",
+    "text": "Arabisch und Englisch auf allen Schildern."
+   },
+   {
+    "id": "AE-wueste",
+    "cat": "landschaft",
+    "text": "Sandwüste, breite moderne Straßen, Palmen am Straßenrand."
+   }
+  ]
+ },
+ "QA": {
+  "name": "Katar",
+  "items": [
+   {
+    "id": "QA-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "QA-arabisch",
+    "cat": "schrift",
+    "text": "Arabisch und Englisch."
+   },
+   {
+    "id": "QA-flach",
+    "cat": "landschaft",
+    "text": "Völlig flache Wüste, moderne Bauten, viele Baustellen."
+   }
+  ]
+ },
+ "OM": {
+  "name": "Oman",
+  "items": [
+   {
+    "id": "OM-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "OM-arabisch",
+    "cat": "schrift",
+    "text": "Arabisch und Englisch."
+   },
+   {
+    "id": "OM-berge",
+    "cat": "landschaft",
+    "text": "Kahle, dunkle Felsberge, weiße flache Häuser."
+   }
+  ]
+ },
+ "LB": {
+  "name": "Libanon",
+  "items": [
+   {
+    "id": "LB-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "LB-arab_fr",
+    "cat": "schrift",
+    "text": "Arabisch mit Französisch (nicht Englisch) auf vielen Schildern."
+   },
+   {
+    "id": "LB-dicht",
+    "cat": "landschaft",
+    "text": "Dicht bebaute Hänge zwischen Meer und Bergen."
+   }
+  ]
+ },
+ "ZA": {
+  "name": "Südafrika",
+  "items": [
+   {
+    "id": "ZA-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "ZA-sprachen",
+    "cat": "schrift",
+    "text": "Englisch, oft auch Afrikaans („straat“, „weg“)."
+   },
+   {
+    "id": "ZA-savanne",
+    "cat": "landschaft",
+    "text": "Trockene Savanne, Häuser hinter hohen Mauern mit Stacheldraht, Minibus-Taxis."
+   },
+   {
+    "id": "ZA-stop",
+    "cat": "schilder",
+    "text": "Viele Kreuzungen mit Stopp in alle Richtungen („4-way stop“)."
+   }
+  ]
+ },
+ "LS": {
+  "name": "Lesotho",
+  "items": [
+   {
+    "id": "LS-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "LS-hochland",
+    "cat": "landschaft",
+    "text": "Kahles Hochland, Rundhütten aus Stein, Menschen in Decken gehüllt."
+   },
+   {
+    "id": "LS-sesotho",
+    "cat": "schrift",
+    "text": "Englisch und Sesotho auf Schildern."
+   }
+  ]
+ },
+ "SZ": {
+  "name": "Eswatini",
+  "items": [
+   {
+    "id": "SZ-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "SZ-huegel",
+    "cat": "landschaft",
+    "text": "Grüne Hügel, Zuckerrohr, Wälder in Plantagen."
+   },
+   {
+    "id": "SZ-englisch",
+    "cat": "schrift",
+    "text": "Englische Schilder ähnlich wie in Südafrika."
+   }
+  ]
+ },
+ "BW": {
+  "name": "Botswana",
+  "items": [
+   {
+    "id": "BW-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "BW-busch",
+    "cat": "landschaft",
+    "text": "Sehr flaches, trockenes Buschland, sandiger Boden."
+   },
+   {
+    "id": "BW-englisch",
+    "cat": "schrift",
+    "text": "Englische Schilder."
+   }
+  ]
+ },
+ "NA": {
+  "name": "Namibia",
+  "items": [
+   {
+    "id": "NA-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "NA-wueste",
+    "cat": "landschaft",
+    "text": "Wüste und Halbwüste, lange Schotterstraßen."
+   },
+   {
+    "id": "NA-deutsch",
+    "cat": "schrift",
+    "text": "Viele deutsche Orts- und Straßennamen (z. B. Swakopmund, Lüderitz)."
+   }
+  ]
+ },
+ "SN": {
+  "name": "Senegal",
+  "items": [
+   {
+    "id": "SN-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "SN-franz",
+    "cat": "schrift",
+    "text": "Französische Schilder."
+   },
+   {
+    "id": "SN-sahel",
+    "cat": "landschaft",
+    "text": "Sandiger Boden, Baobab-Bäume, flache Landschaft."
+   }
+  ]
+ },
+ "GH": {
+  "name": "Ghana",
+  "items": [
+   {
+    "id": "GH-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "GH-englisch",
+    "cat": "schrift",
+    "text": "Englische Schilder, bemalte Läden mit christlichen Namen."
+   },
+   {
+    "id": "GH-rot",
+    "cat": "landschaft",
+    "text": "Rote Erde, tropisches Grün."
+   }
+  ]
+ },
+ "NG": {
+  "name": "Nigeria",
+  "items": [
+   {
+    "id": "NG-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "NG-englisch",
+    "cat": "schrift",
+    "text": "Englische Schilder, viel Werbung."
+   },
+   {
+    "id": "NG-dicht",
+    "cat": "landschaft",
+    "text": "Volle Straßen, gelbe Kleinbusse und Tuk-Tuks in Lagos."
+   }
+  ]
+ },
+ "KE": {
+  "name": "Kenia",
+  "items": [
+   {
+    "id": "KE-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "KE-schnorchel",
+    "cat": "kamera",
+    "text": "Am Google-Auto ist oft ein Schnorchel (Ansaugrohr) vorne sichtbar."
+   },
+   {
+    "id": "KE-rot",
+    "cat": "landschaft",
+    "text": "Rote Erde, Savanne oder grünes Hochland."
+   },
+   {
+    "id": "KE-swahili",
+    "cat": "schrift",
+    "text": "Englisch und Swahili."
+   }
+  ]
+ },
+ "UG": {
+  "name": "Uganda",
+  "items": [
+   {
+    "id": "UG-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – Autos fahren links."
+   },
+   {
+    "id": "UG-gruen",
+    "cat": "landschaft",
+    "text": "Rote Erde, sehr grün, Bananenpflanzen, viele Motorradtaxis („Boda-Boda“)."
+   },
+   {
+    "id": "UG-englisch",
+    "cat": "schrift",
+    "text": "Englische Schilder."
+   }
+  ]
+ },
+ "RW": {
+  "name": "Ruanda",
+  "items": [
+   {
+    "id": "RW-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "RW-huegel",
+    "cat": "landschaft",
+    "text": "Sehr hügelig mit Terrassenfeldern, auffällig sauber."
+   },
+   {
+    "id": "RW-kinyarwanda",
+    "cat": "schrift",
+    "text": "Kinyarwanda, Englisch und Französisch."
+   }
+  ]
+ },
+ "TN": {
+  "name": "Tunesien",
+  "items": [
+   {
+    "id": "TN-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "TN-arab_fr",
+    "cat": "schrift",
+    "text": "Arabisch und Französisch."
+   },
+   {
+    "id": "TN-oliven",
+    "cat": "landschaft",
+    "text": "Olivenhaine, weiße Häuser mit blauen Türen und Fenstern."
+   }
+  ]
+ },
+ "RE": {
+  "name": "Réunion",
+  "items": [
+   {
+    "id": "RE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr – Autos fahren rechts."
+   },
+   {
+    "id": "RE-frankreich",
+    "cat": "schilder",
+    "text": "Französische Schilder und französische EU-Kennzeichen."
+   },
+   {
+    "id": "RE-vulkan",
+    "cat": "landschaft",
+    "text": "Steile Vulkaninsel, Zuckerrohrfelder."
+   }
+  ]
  }
 }
