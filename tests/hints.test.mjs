@@ -8,7 +8,7 @@ const REGIONS = {
   amerika_ozeanien: "US CA MX GT PA DO PR VI CW BM GL MQ CO EC PE BO CL AR UY BR AU NZ GU MP AS",
   asien_afrika: "JP KR TW HK MO PH TH KH LA MY SG ID IN LK BD BT MN KG KZ IL JO AE QA OM LB ZA LS SZ BW NA SN GH NG KE UG RW TN RE",
 };
-const EXPECTED_REGIONS = ["europa", "amerika_ozeanien"];
+const EXPECTED_REGIONS = ["europa", "amerika_ozeanien", "asien_afrika"];
 
 const url = new URL("../data/hints.json", import.meta.url);
 const hints = existsSync(url) ? JSON.parse(readFileSync(url, "utf8")) : {};
