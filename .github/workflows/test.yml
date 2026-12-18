@@ -11,4 +11,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Syntax aller Browser-Module
+        run: for f in js/*.js js/ui/*.js; do node --check "$f" || exit 1; done
       - run: npm test
