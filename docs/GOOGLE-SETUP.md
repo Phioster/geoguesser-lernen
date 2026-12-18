@@ -22,7 +22,8 @@ Menü **APIs & Dienste → Bibliothek**, nacheinander suchen und **Aktivieren**:
 1. **APIs & Dienste → Anmeldedaten → Anmeldedaten erstellen → API-Schlüssel**.
 2. Schlüssel anklicken, Name: `Seite`.
 3. **Anwendungseinschränkungen:** *Websites*, hinzufügen:
-   `https://phioster.github.io/geoguesser-lernen/*`
+   `https://phioster.github.io/*`
+   (nicht mit Pfad – Browser wie Brave schicken nur die Domain mit)
 4. **API-Einschränkungen:** *Schlüssel einschränken* → nur **Maps Embed API**.
 5. Speichern, Schlüssel kopieren und in `js/config.js` eintragen:
    ```js
