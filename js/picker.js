@@ -1,5 +1,6 @@
 // Wählt den nächsten Ort: Mischung der Ortstypen, Schwächen-Gewichtung, keine Wiederholungen.
 export const DEFAULT_MIX = { random: 0.7, capital: 0.15, lehrbuch: 0.15 };
+const LEHRBUCH_FULL = 20;
 
 function weighted(items, weightOf, rng) {
   const total = items.reduce((s, it) => s + weightOf(it), 0);
@@ -17,13 +18,19 @@ export function pickNext({ pool, lehrbuch = [], stats = {}, recent = [], rng = M
     capital: pool.filter((l) => l.type === "capital"),
     lehrbuch: lehrbuch.map((e) => ({ pano: e.pano, lat: e.lat, lng: e.lng, country: e.country, type: "lehrbuch", category: e.category })),
   };
-  const types = Object.keys(byType).filter((t) => byType[t].length && (mix[t] || 0) > 0);
-  if (!types.length) throw new Error("Keine Orte verfügbar");
-  const type = weighted(types, (t) => mix[t], rng);
-
+  // Kleine Lehrbuch-Sammlungen bekommen nur einen Teil ihres Anteils (volle 15 % ab 20 Orten).
+  const weightOf = (t) => (mix[t] || 0) * (t === "lehrbuch" ? Math.min(1, byType.lehrbuch.length / LEHRBUCH_FULL) : 1);
   const recentSet = new Set(recent);
-  let cand = byType[type].filter((l) => !recentSet.has(l.pano));
-  if (!cand.length) cand = byType[type];
+  const fresh = Object.fromEntries(Object.entries(byType).map(([t, l]) => [t, l.filter((x) => !recentSet.has(x.pano))]));
+  let types = Object.keys(byType).filter((t) => fresh[t].length && weightOf(t) > 0);
+  let source = fresh;
+  if (!types.length) {
+    types = Object.keys(byType).filter((t) => byType[t].length && weightOf(t) > 0);
+    source = byType;
+  }
+  if (!types.length) throw new Error("Keine Orte verfügbar");
+  const type = weighted(types, weightOf, rng);
+  const cand = source[type];
 
   const byCountry = {};
   for (const l of cand) (byCountry[l.country] ||= []).push(l);

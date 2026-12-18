@@ -55,8 +55,8 @@ export function createStore(storage = globalThis.localStorage) {
       data.lehrbuch.push(e);
       save();
     },
-    removeLehrbuch(pano) {
-      data.lehrbuch = data.lehrbuch.filter((x) => x.pano !== pano);
+    removeLehrbuch(pano, category) {
+      data.lehrbuch = data.lehrbuch.filter((x) => !(x.pano === pano && x.category === category));
       save();
     },
     lehrbuch() {

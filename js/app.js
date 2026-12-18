@@ -1,7 +1,7 @@
 import { createStore } from "./store.js";
 import { loadCountries } from "./countries.js";
 import { renderMenu } from "./ui/menu.js";
-import { renderGame } from "./ui/game.js";
+import { renderGame, endSession } from "./ui/game.js";
 import { renderResult } from "./ui/result.js";
 import { renderCountries } from "./ui/countries.js";
 import { renderTop10 } from "./ui/top10.js";
@@ -25,8 +25,15 @@ export function show(name, params = {}) {
   root.replaceChildren();
   root.className = `screen-${name}`;
   window.scrollTo(0, 0);
+  if (name !== "menu" && !history.state) history.pushState({ inApp: true }, "");
   cleanup = screens[name](root, ctx, params) || null;
 }
+
+// Zurück-Taste (Android) führt ins Menü statt aus der Seite heraus.
+window.addEventListener("popstate", () => {
+  if (ctx.session) endSession(ctx);
+  else show("menu");
+});
 
 async function loadJson(url) {
   const r = await fetch(url);

@@ -7,7 +7,7 @@ export function renderLehrbuch(root, ctx) {
     const entries = ctx.store.lehrbuch();
     const by = {};
     for (const e of entries) (by[e.country] ||= []).push(e);
-    page.replaceChildren(
+    page.replaceChildren(h("div", {},
       h("button", { onclick: () => ctx.show("menu") }, "← Menü"),
       h("h1", {}, "Lehrbuch-Sammlung"),
       entries.length ? null : h("p", {}, "Noch leer. Tippe im Spiel auf „★ Merken“, wenn du ein schönes Beispiel für ein Merkmal siehst."),
@@ -18,8 +18,8 @@ export function renderLehrbuch(root, ctx) {
             h("span", {}, h("strong", {}, CATEGORIES[e.category] || e.category), e.note ? ` – ${e.note}` : "", h("small", {}, ` (${fmtDate(e.at)})`)),
             h("span", { class: "row" },
               h("button", { class: "small", onclick: () => ctx.show("viewer", { pano: e.pano, lat: e.lat, lng: e.lng, title: `${ctx.countryName(c)}: ${CATEGORIES[e.category] || ""}`, note: e.note, back: "lehrbuch" }) }, "Ansehen"),
-              h("button", { class: "small", onclick: () => { if (confirm("Eintrag löschen?")) { ctx.store.removeLehrbuch(e.pano); draw(); } } }, "Löschen"))))))),
-    );
+              h("button", { class: "small", onclick: () => { if (confirm("Eintrag löschen?")) { ctx.store.removeLehrbuch(e.pano, e.category); draw(); } } }, "Löschen"))))))),
+    ));
   };
   draw();
   root.append(page);

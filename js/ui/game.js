@@ -11,7 +11,7 @@ export function streetViewFrame(pano) {
   if (!EMBED_KEY)
     return h("div", { class: "sv notice" }, "Google-Schlüssel fehlt – siehe docs/GOOGLE-SETUP.md im Repo.");
   return h("div", { class: "sv-wrap" },
-    h("iframe", { class: "sv", src: embedUrl(EMBED_KEY, pano), allowfullscreen: true, loading: "eager", referrerpolicy: "no-referrer-when-downgrade" }),
+    h("iframe", { class: "sv", src: embedUrl(EMBED_KEY, pano), loading: "eager", referrerpolicy: "no-referrer-when-downgrade" }),
     h("div", { class: "cover cover-top" }),
     h("div", { class: "cover cover-bottom" }),
   );
