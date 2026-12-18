@@ -93,3 +93,21 @@ test("removeLehrbuch removes only the given category of a pano", () => {
   s.removeLehrbuch("x", "poller");
   assert.deepEqual(s.lehrbuch().map((e) => e.category), ["masten"]);
 });
+
+test("old data without read field still loads", () => {
+  const old = { version: 1, guesses: [guess({})], lehrbuch: [], hintReports: [] };
+  const s = createStore(fakeStorage({ "geolernen.v1": JSON.stringify(old) }));
+  assert.equal(s.topGuesses().length, 1);
+  assert.equal(s.isChapterRead("schrift"), false);
+});
+
+test("chapter read state toggles and survives export/import", () => {
+  const s = createStore(fakeStorage());
+  s.setChapterRead("schrift", true);
+  assert.equal(s.isChapterRead("schrift"), true);
+  const s2 = createStore(fakeStorage());
+  s2.importJson(s.exportJson());
+  assert.equal(s2.isChapterRead("schrift"), true);
+  s2.setChapterRead("schrift", false);
+  assert.equal(s2.isChapterRead("schrift"), false);
+});

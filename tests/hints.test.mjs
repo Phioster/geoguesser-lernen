@@ -29,7 +29,7 @@ test("hint entries are well-formed", () => {
   for (const [code, e] of Object.entries(hints)) {
     assert.ok(coverage.has(code), `unknown code ${code}`);
     assert.ok(typeof e.name === "string" && e.name.length > 1, `${code} name`);
-    assert.ok(e.items.length >= 3 && e.items.length <= 8, `${code} has ${e.items.length} items`);
+    assert.ok(e.items.length >= 3 && e.items.length <= 10, `${code} has ${e.items.length} items`);
     assert.ok(e.items.some((i) => i.cat === "fahrseite"), `${code} fahrseite`);
     for (const i of e.items) {
       assert.ok(i.cat in CATEGORIES, `${i.id} cat ${i.cat}`);
@@ -37,6 +37,15 @@ test("hint entries are well-formed", () => {
       assert.ok(!ids.has(i.id), `${i.id} duplicate`);
       ids.add(i.id);
       assert.ok(i.text.length >= 15 && i.text.length <= 220, `${i.id} text length ${i.text.length}`);
+      if (i.cat === "verwechslung") {
+        assert.ok(Array.isArray(i.vs) && i.vs.length > 0, `${i.id} vs`);
+        for (const c of i.vs) assert.ok(coverage.has(c) && c !== code, `${i.id} vs ${c}`);
+      }
     }
   }
+});
+
+test("every country has vegetation hints", () => {
+  const need = EXPECTED_REGIONS.flatMap((r) => REGIONS[r].split(" "));
+  assert.deepEqual(need.filter((c) => !hints[c]?.items.some((i) => i.cat === "vegetation")), []);
 });
