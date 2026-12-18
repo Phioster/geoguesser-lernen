@@ -8,6 +8,7 @@ export function renderMenu(root, ctx) {
       h("h1", {}, "GeoGuesser ", h("span", {}, "lernen")),
       h("p", { class: "sub" }, `${ctx.pool.length.toLocaleString("de-DE")} Orte · ${Object.keys(ctx.hints).length} Länder`),
       btn("Spielen", "game", true),
+      btn("Lernen", "learn"),
       btn("Meine Länder", "countries"),
       btn("Top 10 Tipps", "top10"),
       btn("Lehrbuch-Sammlung", "lehrbuch"),

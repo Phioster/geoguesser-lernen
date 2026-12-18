@@ -8,14 +8,15 @@ import { renderTop10 } from "./ui/top10.js";
 import { renderViewer } from "./ui/viewer.js";
 import { renderLehrbuch } from "./ui/lehrbuch.js";
 import { renderBackup } from "./ui/backup.js";
+import { renderLearn } from "./ui/learn.js";
 
 const screens = {
   menu: renderMenu, game: renderGame, result: renderResult, countries: renderCountries,
-  top10: renderTop10, viewer: renderViewer, lehrbuch: renderLehrbuch, backup: renderBackup,
+  top10: renderTop10, viewer: renderViewer, lehrbuch: renderLehrbuch, backup: renderBackup, learn: renderLearn,
 };
 
 const root = document.getElementById("app");
-const ctx = { store: createStore(), pool: [], features: [], hints: {}, session: null, show };
+const ctx = { store: createStore(), pool: [], features: [], hints: {}, learn: [], session: null, show };
 ctx.countryName = (code) => (code && ctx.hints[code]?.name) || code || "Meer / unbekannt";
 
 let cleanup = null;
@@ -42,12 +43,13 @@ async function loadJson(url) {
 }
 
 try {
-  const [features, hints, pool] = await Promise.all([
+  const [features, hints, pool, learn] = await Promise.all([
     loadCountries(),
     loadJson("data/hints.json"),
     loadJson("data/locations.json").catch(() => []),
+    loadJson("data/learn.json").catch(() => []),
   ]);
-  Object.assign(ctx, { features, hints, pool });
+  Object.assign(ctx, { features, hints, pool, learn });
   show("menu");
 } catch (e) {
   root.textContent = `Fehler beim Laden: ${e.message}`;
