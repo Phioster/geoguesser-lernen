@@ -1,0 +1,430 @@
+[
+ {
+  "code": "AD",
+  "weight": 0.3
+ },
+ {
+  "code": "AL",
+  "weight": 0.8
+ },
+ {
+  "code": "AT",
+  "weight": 2
+ },
+ {
+  "code": "BE",
+  "weight": 1.5
+ },
+ {
+  "code": "BG",
+  "weight": 2
+ },
+ {
+  "code": "CH",
+  "weight": 1.5
+ },
+ {
+  "code": "CZ",
+  "weight": 2
+ },
+ {
+  "code": "DE",
+  "weight": 4
+ },
+ {
+  "code": "DK",
+  "weight": 1.5
+ },
+ {
+  "code": "EE",
+  "weight": 1
+ },
+ {
+  "code": "ES",
+  "weight": 5
+ },
+ {
+  "code": "FI",
+  "weight": 3
+ },
+ {
+  "code": "FO",
+  "weight": 0.3
+ },
+ {
+  "code": "FR",
+  "weight": 6
+ },
+ {
+  "code": "GB",
+  "weight": 4
+ },
+ {
+  "code": "GR",
+  "weight": 2
+ },
+ {
+  "code": "HR",
+  "weight": 1.5
+ },
+ {
+  "code": "HU",
+  "weight": 2
+ },
+ {
+  "code": "IE",
+  "weight": 1.5
+ },
+ {
+  "code": "IM",
+  "weight": 0.3
+ },
+ {
+  "code": "IS",
+  "weight": 1
+ },
+ {
+  "code": "IT",
+  "weight": 5
+ },
+ {
+  "code": "JE",
+  "weight": 0.3
+ },
+ {
+  "code": "LI",
+  "weight": 0.3
+ },
+ {
+  "code": "LT",
+  "weight": 1
+ },
+ {
+  "code": "LU",
+  "weight": 0.4
+ },
+ {
+  "code": "LV",
+  "weight": 1
+ },
+ {
+  "code": "MC",
+  "weight": 0.2
+ },
+ {
+  "code": "ME",
+  "weight": 0.5
+ },
+ {
+  "code": "MK",
+  "weight": 0.8
+ },
+ {
+  "code": "MT",
+  "weight": 0.4
+ },
+ {
+  "code": "NL",
+  "weight": 2
+ },
+ {
+  "code": "NO",
+  "weight": 3
+ },
+ {
+  "code": "PL",
+  "weight": 4
+ },
+ {
+  "code": "PT",
+  "weight": 2
+ },
+ {
+  "code": "RO",
+  "weight": 3
+ },
+ {
+  "code": "RS",
+  "weight": 1.5
+ },
+ {
+  "code": "RU",
+  "weight": 8
+ },
+ {
+  "code": "SE",
+  "weight": 3
+ },
+ {
+  "code": "SI",
+  "weight": 0.8
+ },
+ {
+  "code": "SK",
+  "weight": 1.5
+ },
+ {
+  "code": "SM",
+  "weight": 0.2
+ },
+ {
+  "code": "TR",
+  "weight": 3
+ },
+ {
+  "code": "UA",
+  "weight": 3
+ },
+ {
+  "code": "US",
+  "weight": 12
+ },
+ {
+  "code": "CA",
+  "weight": 6
+ },
+ {
+  "code": "MX",
+  "weight": 5
+ },
+ {
+  "code": "GT",
+  "weight": 1
+ },
+ {
+  "code": "PA",
+  "weight": 0.8
+ },
+ {
+  "code": "DO",
+  "weight": 1
+ },
+ {
+  "code": "PR",
+  "weight": 0.6
+ },
+ {
+  "code": "VI",
+  "weight": 0.3
+ },
+ {
+  "code": "CW",
+  "weight": 0.3
+ },
+ {
+  "code": "BM",
+  "weight": 0.3
+ },
+ {
+  "code": "GL",
+  "weight": 0.4
+ },
+ {
+  "code": "MQ",
+  "weight": 0.3
+ },
+ {
+  "code": "CO",
+  "weight": 3
+ },
+ {
+  "code": "EC",
+  "weight": 1.5
+ },
+ {
+  "code": "PE",
+  "weight": 2
+ },
+ {
+  "code": "BO",
+  "weight": 1
+ },
+ {
+  "code": "CL",
+  "weight": 3
+ },
+ {
+  "code": "AR",
+  "weight": 4
+ },
+ {
+  "code": "UY",
+  "weight": 1
+ },
+ {
+  "code": "BR",
+  "weight": 7
+ },
+ {
+  "code": "JP",
+  "weight": 5
+ },
+ {
+  "code": "KR",
+  "weight": 2
+ },
+ {
+  "code": "TW",
+  "weight": 1.5
+ },
+ {
+  "code": "HK",
+  "weight": 0.5
+ },
+ {
+  "code": "MO",
+  "weight": 0.3
+ },
+ {
+  "code": "PH",
+  "weight": 3
+ },
+ {
+  "code": "TH",
+  "weight": 4
+ },
+ {
+  "code": "KH",
+  "weight": 1
+ },
+ {
+  "code": "LA",
+  "weight": 0.6
+ },
+ {
+  "code": "MY",
+  "weight": 2
+ },
+ {
+  "code": "SG",
+  "weight": 0.5
+ },
+ {
+  "code": "ID",
+  "weight": 5
+ },
+ {
+  "code": "IN",
+  "weight": 4
+ },
+ {
+  "code": "LK",
+  "weight": 1
+ },
+ {
+  "code": "BD",
+  "weight": 0.8
+ },
+ {
+  "code": "BT",
+  "weight": 0.4
+ },
+ {
+  "code": "MN",
+  "weight": 1
+ },
+ {
+  "code": "KG",
+  "weight": 0.8
+ },
+ {
+  "code": "KZ",
+  "weight": 2
+ },
+ {
+  "code": "IL",
+  "weight": 1
+ },
+ {
+  "code": "JO",
+  "weight": 0.8
+ },
+ {
+  "code": "AE",
+  "weight": 0.8
+ },
+ {
+  "code": "QA",
+  "weight": 0.4
+ },
+ {
+  "code": "OM",
+  "weight": 0.6
+ },
+ {
+  "code": "LB",
+  "weight": 0.4
+ },
+ {
+  "code": "AU",
+  "weight": 6
+ },
+ {
+  "code": "NZ",
+  "weight": 3
+ },
+ {
+  "code": "GU",
+  "weight": 0.3
+ },
+ {
+  "code": "MP",
+  "weight": 0.3
+ },
+ {
+  "code": "AS",
+  "weight": 0.3
+ },
+ {
+  "code": "ZA",
+  "weight": 5
+ },
+ {
+  "code": "LS",
+  "weight": 0.6
+ },
+ {
+  "code": "SZ",
+  "weight": 0.5
+ },
+ {
+  "code": "BW",
+  "weight": 1
+ },
+ {
+  "code": "NA",
+  "weight": 1
+ },
+ {
+  "code": "SN",
+  "weight": 1
+ },
+ {
+  "code": "GH",
+  "weight": 1
+ },
+ {
+  "code": "NG",
+  "weight": 1.5
+ },
+ {
+  "code": "KE",
+  "weight": 2
+ },
+ {
+  "code": "UG",
+  "weight": 1
+ },
+ {
+  "code": "RW",
+  "weight": 0.6
+ },
+ {
+  "code": "TN",
+  "weight": 1
+ },
+ {
+  "code": "RE",
+  "weight": 0.4
+ }
+]

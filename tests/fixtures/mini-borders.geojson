@@ -1,0 +1,10 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"code":"AA"},"geometry":{"type":"Polygon","coordinates":[
+ [[0,0],[10,0],[10,10],[0,10],[0,0]],
+ [[4,4],[6,4],[6,6],[4,6],[4,4]]]}},
+{"type":"Feature","properties":{"code":"BB"},"geometry":{"type":"Polygon","coordinates":[
+ [[4.5,4.5],[5.5,4.5],[5.5,5.5],[4.5,5.5],[4.5,4.5]]]}},
+{"type":"Feature","properties":{"code":"CC"},"geometry":{"type":"MultiPolygon","coordinates":[
+ [[[20,20],[21,20],[21,21],[20,21],[20,20]]],
+ [[[30,30],[31,30],[31,31],[30,31],[30,30]]]]}}
+]}
