@@ -1,8 +1,8 @@
 :root {
   --bg: #f6f4ef; --ink: #1b1b1b; --muted: #6b6b6b; --card: #fff; --line: #e3dfd6;
   --accent: #0f766e; --accent-ink: #fff; --hit: #15803d; --miss: #b91c1c;
-  /* Abdeckungen für das Street-View-Fenster (auf dem Handy feinjustieren) */
-  --cover-top-h: 0px; --cover-top-w: 260px; --cover-bottom-h: 26px; --cover-bottom-w: 100%;
+  /* Street View ragt oben/unten über den Bildschirm hinaus: Adresskasten und Google-Link bleiben unsichtbar. */
+  --sv-hide-top: 84px; --sv-hide-bottom: 34px;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -25,19 +25,21 @@ button.link { border: 0; background: none; color: var(--accent); padding: 0 0 0 
 .menu h1 { font-size: 2.2em; margin: 0; letter-spacing: -.02em; }
 .menu h1 span { color: var(--accent); }
 
-.screen-game, .screen-viewer { position: fixed; inset: 0; }
-.sv-wrap, .sv { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.screen-game, .screen-viewer { position: fixed; inset: 0; overflow: hidden; }
+.sv-wrap { position: absolute; left: 0; right: 0; top: calc(-1 * var(--sv-hide-top)); bottom: calc(-1 * var(--sv-hide-bottom)); }
+.sv { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .sv.notice { display: grid; place-items: center; padding: 2em; text-align: center; background: #222; color: #eee; }
-.cover { position: absolute; background: #1b1b1b; pointer-events: auto; }
-.cover-top { top: 0; left: 0; width: var(--cover-top-w); height: var(--cover-top-h); }
-.cover-bottom { bottom: 0; left: 0; width: var(--cover-bottom-w); height: var(--cover-bottom-h); }
+.cover { display: none; }
+.sv.notice { top: 0; bottom: 0; }
 .topbar {
   position: absolute; top: env(safe-area-inset-top, 0); left: 0; right: 0; z-index: 10;
   display: flex; gap: .5em; align-items: center; justify-content: space-between; padding: .5em;
+  pointer-events: none;
 }
+.topbar > * { pointer-events: auto; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
 .topbar .count { background: rgba(0,0,0,.6); color: #fff; padding: .3em .7em; border-radius: 999px; font-size: .9em; }
 .guessbox {
-  position: absolute; right: .5em; bottom: calc(var(--cover-bottom-h) + .5em); z-index: 10;
+  position: absolute; right: .5em; bottom: .5em; z-index: 10;
   width: 42vw; min-width: 170px; background: var(--card); border-radius: 12px; padding: .35em;
   box-shadow: 0 4px 18px rgba(0,0,0,.35); transition: width .2s, height .2s;
 }
