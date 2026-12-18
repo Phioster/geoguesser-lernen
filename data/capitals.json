@@ -1,0 +1,644 @@
+[
+ {
+  "country": "AD",
+  "name": "Andorra la Vella",
+  "lat": 42.5063,
+  "lng": 1.5218
+ },
+ {
+  "country": "AL",
+  "name": "Tirana",
+  "lat": 41.3275,
+  "lng": 19.8187
+ },
+ {
+  "country": "AT",
+  "name": "Wien",
+  "lat": 48.2082,
+  "lng": 16.3738
+ },
+ {
+  "country": "BE",
+  "name": "Brüssel",
+  "lat": 50.8503,
+  "lng": 4.3517
+ },
+ {
+  "country": "BG",
+  "name": "Sofia",
+  "lat": 42.6977,
+  "lng": 23.3219
+ },
+ {
+  "country": "CH",
+  "name": "Bern",
+  "lat": 46.948,
+  "lng": 7.4474
+ },
+ {
+  "country": "CZ",
+  "name": "Prag",
+  "lat": 50.0755,
+  "lng": 14.4378
+ },
+ {
+  "country": "DE",
+  "name": "Berlin",
+  "lat": 52.52,
+  "lng": 13.405
+ },
+ {
+  "country": "DK",
+  "name": "Kopenhagen",
+  "lat": 55.6761,
+  "lng": 12.5683
+ },
+ {
+  "country": "EE",
+  "name": "Tallinn",
+  "lat": 59.437,
+  "lng": 24.7536
+ },
+ {
+  "country": "ES",
+  "name": "Madrid",
+  "lat": 40.4168,
+  "lng": -3.7038
+ },
+ {
+  "country": "FI",
+  "name": "Helsinki",
+  "lat": 60.1699,
+  "lng": 24.9384
+ },
+ {
+  "country": "FO",
+  "name": "Tórshavn",
+  "lat": 62.0079,
+  "lng": -6.7909
+ },
+ {
+  "country": "FR",
+  "name": "Paris",
+  "lat": 48.8566,
+  "lng": 2.3522
+ },
+ {
+  "country": "GB",
+  "name": "London",
+  "lat": 51.5074,
+  "lng": -0.1278
+ },
+ {
+  "country": "GR",
+  "name": "Athen",
+  "lat": 37.9838,
+  "lng": 23.7275
+ },
+ {
+  "country": "HR",
+  "name": "Zagreb",
+  "lat": 45.815,
+  "lng": 15.9819
+ },
+ {
+  "country": "HU",
+  "name": "Budapest",
+  "lat": 47.4979,
+  "lng": 19.0402
+ },
+ {
+  "country": "IE",
+  "name": "Dublin",
+  "lat": 53.3498,
+  "lng": -6.2603
+ },
+ {
+  "country": "IM",
+  "name": "Douglas",
+  "lat": 54.1523,
+  "lng": -4.4861
+ },
+ {
+  "country": "IS",
+  "name": "Reykjavík",
+  "lat": 64.1466,
+  "lng": -21.9426
+ },
+ {
+  "country": "IT",
+  "name": "Rom",
+  "lat": 41.9028,
+  "lng": 12.4964
+ },
+ {
+  "country": "JE",
+  "name": "St. Helier",
+  "lat": 49.1858,
+  "lng": -2.11
+ },
+ {
+  "country": "LI",
+  "name": "Vaduz",
+  "lat": 47.141,
+  "lng": 9.5209
+ },
+ {
+  "country": "LT",
+  "name": "Vilnius",
+  "lat": 54.6872,
+  "lng": 25.2797
+ },
+ {
+  "country": "LU",
+  "name": "Luxemburg",
+  "lat": 49.6116,
+  "lng": 6.1319
+ },
+ {
+  "country": "LV",
+  "name": "Riga",
+  "lat": 56.9496,
+  "lng": 24.1052
+ },
+ {
+  "country": "MC",
+  "name": "Monaco",
+  "lat": 43.7384,
+  "lng": 7.4246
+ },
+ {
+  "country": "ME",
+  "name": "Podgorica",
+  "lat": 42.4304,
+  "lng": 19.2594
+ },
+ {
+  "country": "MK",
+  "name": "Skopje",
+  "lat": 41.9981,
+  "lng": 21.4254
+ },
+ {
+  "country": "MT",
+  "name": "Valletta",
+  "lat": 35.8989,
+  "lng": 14.5146
+ },
+ {
+  "country": "NL",
+  "name": "Amsterdam",
+  "lat": 52.3676,
+  "lng": 4.9041
+ },
+ {
+  "country": "NO",
+  "name": "Oslo",
+  "lat": 59.9139,
+  "lng": 10.7522
+ },
+ {
+  "country": "PL",
+  "name": "Warschau",
+  "lat": 52.2297,
+  "lng": 21.0122
+ },
+ {
+  "country": "PT",
+  "name": "Lissabon",
+  "lat": 38.7223,
+  "lng": -9.1393
+ },
+ {
+  "country": "RO",
+  "name": "Bukarest",
+  "lat": 44.4268,
+  "lng": 26.1025
+ },
+ {
+  "country": "RS",
+  "name": "Belgrad",
+  "lat": 44.7866,
+  "lng": 20.4489
+ },
+ {
+  "country": "RU",
+  "name": "Moskau",
+  "lat": 55.7558,
+  "lng": 37.6173
+ },
+ {
+  "country": "SE",
+  "name": "Stockholm",
+  "lat": 59.3293,
+  "lng": 18.0686
+ },
+ {
+  "country": "SI",
+  "name": "Ljubljana",
+  "lat": 46.0569,
+  "lng": 14.5058
+ },
+ {
+  "country": "SK",
+  "name": "Bratislava",
+  "lat": 48.1486,
+  "lng": 17.1077
+ },
+ {
+  "country": "SM",
+  "name": "San Marino",
+  "lat": 43.9424,
+  "lng": 12.4578
+ },
+ {
+  "country": "TR",
+  "name": "Ankara",
+  "lat": 39.9334,
+  "lng": 32.8597
+ },
+ {
+  "country": "UA",
+  "name": "Kiew",
+  "lat": 50.4501,
+  "lng": 30.5234
+ },
+ {
+  "country": "US",
+  "name": "Washington",
+  "lat": 38.9072,
+  "lng": -77.0369
+ },
+ {
+  "country": "CA",
+  "name": "Ottawa",
+  "lat": 45.4215,
+  "lng": -75.6972
+ },
+ {
+  "country": "MX",
+  "name": "Mexiko-Stadt",
+  "lat": 19.4326,
+  "lng": -99.1332
+ },
+ {
+  "country": "GT",
+  "name": "Guatemala-Stadt",
+  "lat": 14.6349,
+  "lng": -90.5069
+ },
+ {
+  "country": "PA",
+  "name": "Panama-Stadt",
+  "lat": 8.9824,
+  "lng": -79.5199
+ },
+ {
+  "country": "DO",
+  "name": "Santo Domingo",
+  "lat": 18.4861,
+  "lng": -69.9312
+ },
+ {
+  "country": "PR",
+  "name": "San Juan",
+  "lat": 18.4655,
+  "lng": -66.1057
+ },
+ {
+  "country": "VI",
+  "name": "Charlotte Amalie",
+  "lat": 18.3419,
+  "lng": -64.9307
+ },
+ {
+  "country": "CW",
+  "name": "Willemstad",
+  "lat": 12.1091,
+  "lng": -68.9316
+ },
+ {
+  "country": "BM",
+  "name": "Hamilton",
+  "lat": 32.2949,
+  "lng": -64.7814
+ },
+ {
+  "country": "GL",
+  "name": "Nuuk",
+  "lat": 64.1814,
+  "lng": -51.6941
+ },
+ {
+  "country": "MQ",
+  "name": "Fort-de-France",
+  "lat": 14.6161,
+  "lng": -61.0588
+ },
+ {
+  "country": "CO",
+  "name": "Bogotá",
+  "lat": 4.711,
+  "lng": -74.0721
+ },
+ {
+  "country": "EC",
+  "name": "Quito",
+  "lat": -0.1807,
+  "lng": -78.4678
+ },
+ {
+  "country": "PE",
+  "name": "Lima",
+  "lat": -12.0464,
+  "lng": -77.0428
+ },
+ {
+  "country": "BO",
+  "name": "La Paz",
+  "lat": -16.4897,
+  "lng": -68.1193
+ },
+ {
+  "country": "CL",
+  "name": "Santiago",
+  "lat": -33.4489,
+  "lng": -70.6693
+ },
+ {
+  "country": "AR",
+  "name": "Buenos Aires",
+  "lat": -34.6037,
+  "lng": -58.3816
+ },
+ {
+  "country": "UY",
+  "name": "Montevideo",
+  "lat": -34.9011,
+  "lng": -56.1645
+ },
+ {
+  "country": "BR",
+  "name": "Brasília",
+  "lat": -15.7975,
+  "lng": -47.8919
+ },
+ {
+  "country": "JP",
+  "name": "Tokio",
+  "lat": 35.6762,
+  "lng": 139.6503
+ },
+ {
+  "country": "KR",
+  "name": "Seoul",
+  "lat": 37.5665,
+  "lng": 126.978
+ },
+ {
+  "country": "TW",
+  "name": "Taipeh",
+  "lat": 25.033,
+  "lng": 121.5654
+ },
+ {
+  "country": "HK",
+  "name": "Hongkong",
+  "lat": 22.3193,
+  "lng": 114.1694
+ },
+ {
+  "country": "MO",
+  "name": "Macau",
+  "lat": 22.1987,
+  "lng": 113.5439
+ },
+ {
+  "country": "PH",
+  "name": "Manila",
+  "lat": 14.5995,
+  "lng": 120.9842
+ },
+ {
+  "country": "TH",
+  "name": "Bangkok",
+  "lat": 13.7563,
+  "lng": 100.5018
+ },
+ {
+  "country": "KH",
+  "name": "Phnom Penh",
+  "lat": 11.5564,
+  "lng": 104.9282
+ },
+ {
+  "country": "LA",
+  "name": "Vientiane",
+  "lat": 17.9757,
+  "lng": 102.6331
+ },
+ {
+  "country": "MY",
+  "name": "Kuala Lumpur",
+  "lat": 3.139,
+  "lng": 101.6869
+ },
+ {
+  "country": "SG",
+  "name": "Singapur",
+  "lat": 1.3521,
+  "lng": 103.8198
+ },
+ {
+  "country": "ID",
+  "name": "Jakarta",
+  "lat": -6.2088,
+  "lng": 106.8456
+ },
+ {
+  "country": "IN",
+  "name": "Neu-Delhi",
+  "lat": 28.6139,
+  "lng": 77.209
+ },
+ {
+  "country": "LK",
+  "name": "Colombo",
+  "lat": 6.9271,
+  "lng": 79.8612
+ },
+ {
+  "country": "BD",
+  "name": "Dhaka",
+  "lat": 23.8103,
+  "lng": 90.4125
+ },
+ {
+  "country": "BT",
+  "name": "Thimphu",
+  "lat": 27.4728,
+  "lng": 89.639
+ },
+ {
+  "country": "MN",
+  "name": "Ulaanbaatar",
+  "lat": 47.8864,
+  "lng": 106.9057
+ },
+ {
+  "country": "KG",
+  "name": "Bischkek",
+  "lat": 42.8746,
+  "lng": 74.5698
+ },
+ {
+  "country": "KZ",
+  "name": "Astana",
+  "lat": 51.1694,
+  "lng": 71.4491
+ },
+ {
+  "country": "IL",
+  "name": "Jerusalem",
+  "lat": 31.7683,
+  "lng": 35.2137
+ },
+ {
+  "country": "JO",
+  "name": "Amman",
+  "lat": 31.9454,
+  "lng": 35.9284
+ },
+ {
+  "country": "AE",
+  "name": "Abu Dhabi",
+  "lat": 24.4539,
+  "lng": 54.3773
+ },
+ {
+  "country": "QA",
+  "name": "Doha",
+  "lat": 25.2854,
+  "lng": 51.531
+ },
+ {
+  "country": "OM",
+  "name": "Maskat",
+  "lat": 23.588,
+  "lng": 58.3829
+ },
+ {
+  "country": "LB",
+  "name": "Beirut",
+  "lat": 33.8938,
+  "lng": 35.5018
+ },
+ {
+  "country": "AU",
+  "name": "Canberra",
+  "lat": -35.2809,
+  "lng": 149.13
+ },
+ {
+  "country": "NZ",
+  "name": "Wellington",
+  "lat": -41.2865,
+  "lng": 174.7762
+ },
+ {
+  "country": "GU",
+  "name": "Hagåtña",
+  "lat": 13.4757,
+  "lng": 144.7489
+ },
+ {
+  "country": "MP",
+  "name": "Saipan",
+  "lat": 15.1778,
+  "lng": 145.7508
+ },
+ {
+  "country": "AS",
+  "name": "Pago Pago",
+  "lat": -14.2756,
+  "lng": -170.702
+ },
+ {
+  "country": "ZA",
+  "name": "Pretoria",
+  "lat": -25.7479,
+  "lng": 28.2293
+ },
+ {
+  "country": "LS",
+  "name": "Maseru",
+  "lat": -29.3151,
+  "lng": 27.4869
+ },
+ {
+  "country": "SZ",
+  "name": "Mbabane",
+  "lat": -26.3054,
+  "lng": 31.1367
+ },
+ {
+  "country": "BW",
+  "name": "Gaborone",
+  "lat": -24.6282,
+  "lng": 25.9231
+ },
+ {
+  "country": "NA",
+  "name": "Windhoek",
+  "lat": -22.5609,
+  "lng": 17.0658
+ },
+ {
+  "country": "SN",
+  "name": "Dakar",
+  "lat": 14.7167,
+  "lng": -17.4677
+ },
+ {
+  "country": "GH",
+  "name": "Accra",
+  "lat": 5.6037,
+  "lng": -0.187
+ },
+ {
+  "country": "NG",
+  "name": "Abuja",
+  "lat": 9.0765,
+  "lng": 7.3986
+ },
+ {
+  "country": "KE",
+  "name": "Nairobi",
+  "lat": -1.2921,
+  "lng": 36.8219
+ },
+ {
+  "country": "UG",
+  "name": "Kampala",
+  "lat": 0.3476,
+  "lng": 32.5825
+ },
+ {
+  "country": "RW",
+  "name": "Kigali",
+  "lat": -1.9441,
+  "lng": 30.0619
+ },
+ {
+  "country": "TN",
+  "name": "Tunis",
+  "lat": 36.8065,
+  "lng": 10.1815
+ },
+ {
+  "country": "RE",
+  "name": "Saint-Denis",
+  "lat": -20.8823,
+  "lng": 55.4504
+ }
+]

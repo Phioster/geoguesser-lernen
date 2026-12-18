@@ -1,0 +1,31 @@
+name: collect
+on:
+  workflow_dispatch:
+    inputs:
+      random:
+        description: Anzahl zufällige Orte
+        default: "17000"
+      capital:
+        description: Anzahl Hauptstadt-Orte
+        default: "3000"
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/collect.mjs
+        env:
+          STREETVIEW_KEY: ${{ secrets.STREETVIEW_KEY }}
+          TARGET_RANDOM: ${{ inputs.random }}
+          TARGET_CAPITAL: ${{ inputs.capital }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/locations.json
+          git commit -m "data: location pool" && git push || echo "nichts zu committen"
