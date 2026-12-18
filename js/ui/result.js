@@ -32,9 +32,9 @@ export function renderResult(root, ctx, { guess: g }) {
   while (gl - g.lng > 180) gl -= 360;
   while (g.lng - gl > 180) gl += 360;
   const p = [g.guessLat, gl];
-  L.circleMarker(t, { radius: 8, color: "#16a34a", fillOpacity: 1 }).addTo(map).bindTooltip("Ziel");
+  L.circleMarker(t, { radius: 8, color: "#22c55e", fillOpacity: 1 }).addTo(map).bindTooltip("Ziel");
   L.marker(p).addTo(map).bindTooltip("Dein Tipp");
-  L.polyline([t, p], { dashArray: "6 6", color: "#111" }).addTo(map);
+  L.polyline([t, p], { dashArray: "6 6", color: "#f5f5f5" }).addTo(map);
   map.fitBounds([t, p], { padding: [30, 30], maxZoom: 12 });
   return () => map.remove();
 }

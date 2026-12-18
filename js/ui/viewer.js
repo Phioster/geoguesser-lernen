@@ -14,7 +14,7 @@ export function renderViewer(root, ctx, p) {
   const map = L.map(mapEl, { zoomControl: false });
   osmLayer().addTo(map);
   const t = [p.lat, p.lng];
-  L.circleMarker(t, { radius: 7, color: "#16a34a", fillOpacity: 1 }).addTo(map);
+  L.circleMarker(t, { radius: 7, color: "#22c55e", fillOpacity: 1 }).addTo(map);
   if (p.guessLat != null) {
     L.marker([p.guessLat, p.guessLng]).addTo(map);
     map.fitBounds([t, [p.guessLat, p.guessLng]], { padding: [20, 20], maxZoom: 12 });
