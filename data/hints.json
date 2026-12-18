@@ -1,0 +1,1052 @@
+{
+ "AD": {
+  "name": "Andorra",
+  "items": [
+   {
+    "id": "AD-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "AD-katalanisch",
+    "cat": "schrift",
+    "text": "Katalanisch: „l·l“ mit Mittelpunkt, Wörter wie „carrer“, „avinguda“, „carretera“."
+   },
+   {
+    "id": "AD-taeler",
+    "cat": "landschaft",
+    "text": "Nur steile Pyrenäen-Täler, Steinhäuser mit dunklen Schieferdächern, viele Hotels und Läden an der Hauptstraße."
+   }
+  ]
+ },
+ "AL": {
+  "name": "Albanien",
+  "items": [
+   {
+    "id": "AL-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "AL-ee",
+    "cat": "schrift",
+    "text": "Lateinschrift mit „ë“ und „ç“; Straße heißt „Rruga“."
+   },
+   {
+    "id": "AL-kz",
+    "cat": "kennzeichen",
+    "text": "Blauer Streifen links mit „AL“, aber ohne EU-Sternenkreis."
+   },
+   {
+    "id": "AL-bunker",
+    "cat": "landschaft",
+    "text": "Kleine Betonbunker (Kuppeln) am Straßenrand, auffällig viele ältere Mercedes."
+   }
+  ]
+ },
+ "AT": {
+  "name": "Österreich",
+  "items": [
+   {
+    "id": "AT-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "AT-kz",
+    "cat": "kennzeichen",
+    "text": "Kennzeichen mit rot-weiß-rotem Rand oben und unten – sonst nirgends so."
+   },
+   {
+    "id": "AT-deutsch",
+    "cat": "schrift",
+    "text": "Deutsch; „Straße“, „Gasse“ und Ortsnamen auf „-dorf“, „-ing“ häufig."
+   },
+   {
+    "id": "AT-alpen",
+    "cat": "landschaft",
+    "text": "Alpen, Holzbalkone mit Blumen, sehr gepflegte Dörfer."
+   }
+  ]
+ },
+ "BE": {
+  "name": "Belgien",
+  "items": [
+   {
+    "id": "BE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "BE-kz",
+    "cat": "kennzeichen",
+    "text": "Kennzeichen weiß mit roter Schrift – sehr eindeutig."
+   },
+   {
+    "id": "BE-sprachen",
+    "cat": "schrift",
+    "text": "Norden Niederländisch („straat“), Süden Französisch („rue“); im Osten auch Deutsch."
+   },
+   {
+    "id": "BE-backstein",
+    "cat": "landschaft",
+    "text": "Backsteinhäuser, oft eng aneinander, Straßen mit Kopfsteinpflaster oder Betonplatten."
+   }
+  ]
+ },
+ "BG": {
+  "name": "Bulgarien",
+  "items": [
+   {
+    "id": "BG-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "BG-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit vielen „ъ“; anders als in Russland gibt es kein „ы“ und kein „э“."
+   },
+   {
+    "id": "BG-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „BG“."
+   },
+   {
+    "id": "BG-land",
+    "cat": "landschaft",
+    "text": "Plattenbauten in Städten, auf dem Land alte Ladas und rissige Straßen."
+   }
+  ]
+ },
+ "CH": {
+  "name": "Schweiz",
+  "items": [
+   {
+    "id": "CH-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "CH-ortstafel",
+    "cat": "schilder",
+    "text": "Ortstafeln blau mit weißer Schrift; gelbe Wanderwegweiser sind sehr typisch."
+   },
+   {
+    "id": "CH-kz",
+    "cat": "kennzeichen",
+    "text": "Weiße Kennzeichen ohne EU-Streifen, mit Schweizer und Kantonswappen; vorne oft schmal."
+   },
+   {
+    "id": "CH-sprachen",
+    "cat": "schrift",
+    "text": "Deutsch, Französisch oder Italienisch je nach Region; Deutsch ohne „ß“ („Strasse“)."
+   }
+  ]
+ },
+ "CZ": {
+  "name": "Tschechien",
+  "items": [
+   {
+    "id": "CZ-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "CZ-hacek",
+    "cat": "schrift",
+    "text": "Tschechisch mit „ě“, „ř“ und „ů“ – „ř“ und „ů“ gibt es in der Slowakei nicht."
+   },
+   {
+    "id": "CZ-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „CZ“."
+   },
+   {
+    "id": "CZ-land",
+    "cat": "landschaft",
+    "text": "Hügel mit Feldern, Dörfer mit orangen Ziegeldächern, Alleen entlang der Landstraßen."
+   }
+  ]
+ },
+ "DE": {
+  "name": "Deutschland",
+  "items": [
+   {
+    "id": "DE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "DE-leitpfosten",
+    "cat": "poller",
+    "text": "Leitpfosten weiß mit schwarzem, schräg verlaufendem Band und Reflektor."
+   },
+   {
+    "id": "DE-ortstafel",
+    "cat": "schilder",
+    "text": "Ortstafeln gelb mit schwarzer Schrift."
+   },
+   {
+    "id": "DE-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „D“, rundes Siegel zwischen Stadtkürzel und Nummer."
+   },
+   {
+    "id": "DE-deutsch",
+    "cat": "schrift",
+    "text": "Deutsch mit „ß“; „Straße“, „Weg“, „Platz“."
+   }
+  ]
+ },
+ "DK": {
+  "name": "Dänemark",
+  "items": [
+   {
+    "id": "DK-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "DK-ae",
+    "cat": "schrift",
+    "text": "Dänisch mit „æ“, „ø“, „å“; Wörter wie „vej“ und „gade“."
+   },
+   {
+    "id": "DK-flach",
+    "cat": "landschaft",
+    "text": "Sehr flach, Felder, rote oder gelbe Backsteinhäuser, viele Windräder."
+   },
+   {
+    "id": "DK-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „DK“ und rotem Rand."
+   }
+  ]
+ },
+ "EE": {
+  "name": "Estland",
+  "items": [
+   {
+    "id": "EE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "EE-o",
+    "cat": "schrift",
+    "text": "Estnisch mit „õ“ (gibt es in Finnland nicht); „tänav“ heißt Straße."
+   },
+   {
+    "id": "EE-wald",
+    "cat": "landschaft",
+    "text": "Flach, viel Kiefern- und Birkenwald, Holzhäuser."
+   },
+   {
+    "id": "EE-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „EST“."
+   }
+  ]
+ },
+ "ES": {
+  "name": "Spanien",
+  "items": [
+   {
+    "id": "ES-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "ES-n",
+    "cat": "schrift",
+    "text": "Spanisch mit „ñ“; regional auch Katalanisch (Osten) oder Baskisch (viele „tx“, „k“)."
+   },
+   {
+    "id": "ES-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „E“, keine farbigen Streifen rechts – anders als Portugal."
+   },
+   {
+    "id": "ES-trocken",
+    "cat": "landschaft",
+    "text": "Im Süden und Inland trocken mit Olivenhainen und weißen Dörfern; im Norden grün."
+   }
+  ]
+ },
+ "FI": {
+  "name": "Finnland",
+  "items": [
+   {
+    "id": "FI-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "FI-linien",
+    "cat": "schilder",
+    "text": "Gelbe Mittellinie auf zweispurigen Straßen, weiße Randlinien."
+   },
+   {
+    "id": "FI-doppel",
+    "cat": "schrift",
+    "text": "Finnisch mit vielen Doppelvokalen („aa“, „ää“, „yy“); an der Küste zusätzlich Schwedisch."
+   },
+   {
+    "id": "FI-wald",
+    "cat": "landschaft",
+    "text": "Endlose Nadelwälder, Seen, rote oder gelbe Holzhäuser."
+   }
+  ]
+ },
+ "FO": {
+  "name": "Färöer",
+  "items": [
+   {
+    "id": "FO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "FO-faeroeisch",
+    "cat": "schrift",
+    "text": "Färöisch mit „ð“, „ø“ und „á“."
+   },
+   {
+    "id": "FO-kahl",
+    "cat": "landschaft",
+    "text": "Baumlose grüne Steilhänge, Schafe, bunte Häuser mit Grasdächern am Fjord."
+   }
+  ]
+ },
+ "FR": {
+  "name": "Frankreich",
+  "items": [
+   {
+    "id": "FR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "FR-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit blauem Streifen links UND rechts (rechts Regionslogo und Nummer)."
+   },
+   {
+    "id": "FR-leitpfosten",
+    "cat": "poller",
+    "text": "Weiße Leitpfosten mit schwarzem Schrägband und Reflektor."
+   },
+   {
+    "id": "FR-ortstafel",
+    "cat": "schilder",
+    "text": "Ortsschilder weiß mit rotem Rand; Wegweiser oft weiß mit schwarzer Schrift."
+   },
+   {
+    "id": "FR-franz",
+    "cat": "schrift",
+    "text": "Französisch: „rue“, „route“, „chemin“, „centre ville“."
+   }
+  ]
+ },
+ "GB": {
+  "name": "Großbritannien",
+  "items": [
+   {
+    "id": "GB-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – eines der wenigen Länder Europas."
+   },
+   {
+    "id": "GB-kz",
+    "cat": "kennzeichen",
+    "text": "Vorne weißes, hinten gelbes Kennzeichen."
+   },
+   {
+    "id": "GB-linien",
+    "cat": "schilder",
+    "text": "Doppelte gelbe Linien am Rand (Halteverbot); Schilder in Englisch, in Wales zweisprachig."
+   },
+   {
+    "id": "GB-hecken",
+    "cat": "landschaft",
+    "text": "Hecken und Steinmauern an engen Landstraßen, Backstein-Reihenhäuser."
+   }
+  ]
+ },
+ "GR": {
+  "name": "Griechenland",
+  "items": [
+   {
+    "id": "GR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "GR-griechisch",
+    "cat": "schrift",
+    "text": "Griechische Schrift; Ortsschilder meist zusätzlich in Lateinschrift."
+   },
+   {
+    "id": "GR-trocken",
+    "cat": "landschaft",
+    "text": "Trockene, felsige Hügel, Olivenbäume, weiße Häuser auf Inseln."
+   },
+   {
+    "id": "GR-kapellen",
+    "cat": "schilder",
+    "text": "Kleine Gedenk-Kapellchen auf Pfosten am Straßenrand sind sehr häufig."
+   }
+  ]
+ },
+ "HR": {
+  "name": "Kroatien",
+  "items": [
+   {
+    "id": "HR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "HR-kroatisch",
+    "cat": "schrift",
+    "text": "Lateinschrift mit „č“, „ć“, „đ“, „š“, „ž“ – „ć“ und „đ“ gibt es in Slowenien nicht."
+   },
+   {
+    "id": "HR-karst",
+    "cat": "landschaft",
+    "text": "An der Küste heller Karstfels und Steinmauern, im Inland flach und grün."
+   },
+   {
+    "id": "HR-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „HR“ und rot-weißem Schachbrettwappen in der Mitte."
+   }
+  ]
+ },
+ "HU": {
+  "name": "Ungarn",
+  "items": [
+   {
+    "id": "HU-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "HU-ungarisch",
+    "cat": "schrift",
+    "text": "Ungarisch mit „ő“ und „ű“ – diese Buchstaben gibt es sonst praktisch nirgends."
+   },
+   {
+    "id": "HU-loecher",
+    "cat": "masten",
+    "text": "Betonmasten mit Löchern („Lochmasten“) sind sehr typisch."
+   },
+   {
+    "id": "HU-flach",
+    "cat": "landschaft",
+    "text": "Sehr flach, große Felder, Dörfer mit langen geraden Straßen."
+   }
+  ]
+ },
+ "IE": {
+  "name": "Irland",
+  "items": [
+   {
+    "id": "IE-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – eines der wenigen Länder Europas."
+   },
+   {
+    "id": "IE-gelb",
+    "cat": "schilder",
+    "text": "Gelbe rautenförmige Warnschilder; gelbe Randlinien; Ortsnamen zweisprachig Irisch/Englisch."
+   },
+   {
+    "id": "IE-kz",
+    "cat": "kennzeichen",
+    "text": "Weiße EU-Kennzeichen mit „IRL“, beginnend mit Jahreszahl (z. B. „19-D-…“)."
+   },
+   {
+    "id": "IE-gruen",
+    "cat": "landschaft",
+    "text": "Sehr grün, Steinmauern, Hecken, verstreute Einfamilienhäuser."
+   }
+  ]
+ },
+ "IM": {
+  "name": "Isle of Man",
+  "items": [
+   {
+    "id": "IM-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – eines der wenigen Länder Europas."
+   },
+   {
+    "id": "IM-insel",
+    "cat": "landschaft",
+    "text": "Kleine grüne Insel, Steinhäuser, Landschaft wie in Großbritannien."
+   },
+   {
+    "id": "IM-brit",
+    "cat": "schilder",
+    "text": "Schilder im britischen Stil; Kennzeichen ohne EU-Streifen, oft mit „MN“."
+   }
+  ]
+ },
+ "IS": {
+  "name": "Island",
+  "items": [
+   {
+    "id": "IS-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "IS-thorn",
+    "cat": "schrift",
+    "text": "Isländisch mit „þ“ und „ð“."
+   },
+   {
+    "id": "IS-kahl",
+    "cat": "landschaft",
+    "text": "Fast keine Bäume, Lavafelder, Moos, Berge und Wasserfälle."
+   }
+  ]
+ },
+ "IT": {
+  "name": "Italien",
+  "items": [
+   {
+    "id": "IT-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "IT-kz",
+    "cat": "kennzeichen",
+    "text": "Blauer Streifen links und rechts wie in Frankreich, aber rechts ohne Logo (nur Jahr/Provinz)."
+   },
+   {
+    "id": "IT-ital",
+    "cat": "schrift",
+    "text": "Italienisch: „via“, „strada“, „piazza“; in Südtirol zweisprachig."
+   },
+   {
+    "id": "IT-leitpfosten",
+    "cat": "poller",
+    "text": "Weiße Leitpfosten mit schwarzem Kopfband und Reflektor."
+   }
+  ]
+ },
+ "JE": {
+  "name": "Jersey",
+  "items": [
+   {
+    "id": "JE-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – eines der wenigen Länder Europas."
+   },
+   {
+    "id": "JE-franz",
+    "cat": "schrift",
+    "text": "Viele französische Straßennamen („rue“) trotz britischem Stil."
+   },
+   {
+    "id": "JE-insel",
+    "cat": "landschaft",
+    "text": "Kleine Insel, Granithäuser, enge Straßen, Kennzeichen beginnen mit „J“."
+   }
+  ]
+ },
+ "LI": {
+  "name": "Liechtenstein",
+  "items": [
+   {
+    "id": "LI-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "LI-kz",
+    "cat": "kennzeichen",
+    "text": "Schwarze Kennzeichen mit weißer Schrift und „FL“."
+   },
+   {
+    "id": "LI-rheintal",
+    "cat": "landschaft",
+    "text": "Rheintal mit steilen Bergen, Schweizer Baustil."
+   }
+  ]
+ },
+ "LT": {
+  "name": "Litauen",
+  "items": [
+   {
+    "id": "LT-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "LT-litauisch",
+    "cat": "schrift",
+    "text": "Litauisch mit „ą“, „ę“, „ė“, „į“, „ų“, „ū“; „gatvė“ heißt Straße."
+   },
+   {
+    "id": "LT-flach",
+    "cat": "landschaft",
+    "text": "Flach, Wälder und Felder, Holzhäuser."
+   },
+   {
+    "id": "LT-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „LT“."
+   }
+  ]
+ },
+ "LU": {
+  "name": "Luxemburg",
+  "items": [
+   {
+    "id": "LU-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "LU-kz",
+    "cat": "kennzeichen",
+    "text": "Gelbe Kennzeichen vorne und hinten (wie Niederlande), mit „L“."
+   },
+   {
+    "id": "LU-franz",
+    "cat": "schrift",
+    "text": "Schilder meist Französisch („rue“), Ortsnamen oft auch luxemburgisch."
+   },
+   {
+    "id": "LU-huegel",
+    "cat": "landschaft",
+    "text": "Hügelig, Wald, gepflegte Steinhäuser."
+   }
+  ]
+ },
+ "LV": {
+  "name": "Lettland",
+  "items": [
+   {
+    "id": "LV-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "LV-lettisch",
+    "cat": "schrift",
+    "text": "Lettisch mit Längenstrichen „ā“, „ē“, „ī“, „ū“ und „ķ“, „ļ“, „ņ“; „iela“ heißt Straße."
+   },
+   {
+    "id": "LV-flach",
+    "cat": "landschaft",
+    "text": "Flach, Wälder, Holzhäuser, oft Schotterstraßen."
+   },
+   {
+    "id": "LV-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „LV“."
+   }
+  ]
+ },
+ "MC": {
+  "name": "Monaco",
+  "items": [
+   {
+    "id": "MC-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "MC-stadt",
+    "cat": "landschaft",
+    "text": "Dichte Hochhausstadt am Steilhang über dem Mittelmeer."
+   },
+   {
+    "id": "MC-franz",
+    "cat": "schrift",
+    "text": "Französische Schilder; Kennzeichen ohne EU-Streifen mit Wappen."
+   }
+  ]
+ },
+ "ME": {
+  "name": "Montenegro",
+  "items": [
+   {
+    "id": "ME-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "ME-latein",
+    "cat": "schrift",
+    "text": "Meist Lateinschrift („ulica“), teils Kyrillisch."
+   },
+   {
+    "id": "ME-berge",
+    "cat": "landschaft",
+    "text": "Sehr bergig, Karst, an der Küste Buchten mit Steinhäusern."
+   }
+  ]
+ },
+ "MK": {
+  "name": "Nordmazedonien",
+  "items": [
+   {
+    "id": "MK-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "MK-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit „ѓ“, „ќ“, „ѕ“, „љ“, „њ“, „џ“ – „ѓ“ und „ќ“ gibt es in Serbien nicht."
+   },
+   {
+    "id": "MK-trocken",
+    "cat": "landschaft",
+    "text": "Trockene Hügel, Gebirge, rote Ziegeldächer."
+   }
+  ]
+ },
+ "MT": {
+  "name": "Malta",
+  "items": [
+   {
+    "id": "MT-seite",
+    "cat": "fahrseite",
+    "text": "Linksverkehr – eines der wenigen Länder Europas."
+   },
+   {
+    "id": "MT-kalk",
+    "cat": "landschaft",
+    "text": "Gelblicher Kalkstein überall, Steinmauern, trockene Landschaft."
+   },
+   {
+    "id": "MT-maltesisch",
+    "cat": "schrift",
+    "text": "Maltesisch mit „ħ“, „ċ“, „ġ“, „ż“; Englisch ebenfalls."
+   }
+  ]
+ },
+ "NL": {
+  "name": "Niederlande",
+  "items": [
+   {
+    "id": "NL-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "NL-kz",
+    "cat": "kennzeichen",
+    "text": "Gelbe Kennzeichen vorne und hinten mit „NL“."
+   },
+   {
+    "id": "NL-radweg",
+    "cat": "schilder",
+    "text": "Rote Radwege überall, Backsteinhäuser, Kanäle."
+   },
+   {
+    "id": "NL-keine",
+    "cat": "masten",
+    "text": "Kaum Strommasten – Leitungen liegen fast alle unter der Erde."
+   },
+   {
+    "id": "NL-nl",
+    "cat": "schrift",
+    "text": "Niederländisch: „straat“, „weg“, „ij“ häufig."
+   }
+  ]
+ },
+ "NO": {
+  "name": "Norwegen",
+  "items": [
+   {
+    "id": "NO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "NO-linien",
+    "cat": "schilder",
+    "text": "Gelbe Mittellinie – zusammen mit Finnland, aber Norwegen ist viel bergiger."
+   },
+   {
+    "id": "NO-oe",
+    "cat": "schrift",
+    "text": "Norwegisch mit „æ“, „ø“, „å“; „vei“/„veg“ heißt Weg."
+   },
+   {
+    "id": "NO-fjord",
+    "cat": "landschaft",
+    "text": "Fjorde, steile Berge, rote und weiße Holzhäuser."
+   }
+  ]
+ },
+ "PL": {
+  "name": "Polen",
+  "items": [
+   {
+    "id": "PL-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "PL-rot",
+    "cat": "poller",
+    "text": "Weiße Leitpfosten mit rotem Streifen und Reflektor."
+   },
+   {
+    "id": "PL-polnisch",
+    "cat": "schrift",
+    "text": "Polnisch mit „ł“, „ą“, „ę“, „ż“, „ś“; „ulica“ (ul.) heißt Straße."
+   },
+   {
+    "id": "PL-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „PL“."
+   },
+   {
+    "id": "PL-flach",
+    "cat": "landschaft",
+    "text": "Meist flach, Felder und Kiefernwälder."
+   }
+  ]
+ },
+ "PT": {
+  "name": "Portugal",
+  "items": [
+   {
+    "id": "PT-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "PT-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen, bei vielen Autos mit zusätzlichem gelbem Streifen rechts."
+   },
+   {
+    "id": "PT-portug",
+    "cat": "schrift",
+    "text": "Portugiesisch mit „ã“, „õ“, „ç“; „rua“ heißt Straße."
+   },
+   {
+    "id": "PT-eukalyptus",
+    "cat": "landschaft",
+    "text": "Viele Eukalyptuswälder, Häuser mit Fliesen und Terrakottadächern."
+   }
+  ]
+ },
+ "RO": {
+  "name": "Rumänien",
+  "items": [
+   {
+    "id": "RO-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "RO-rumaen",
+    "cat": "schrift",
+    "text": "Rumänisch mit „ă“, „â“, „î“, „ș“, „ț“; „strada“ heißt Straße."
+   },
+   {
+    "id": "RO-land",
+    "cat": "landschaft",
+    "text": "Dörfer mit Zäunen und Toren direkt an der Straße, Pferdewagen kommen vor."
+   },
+   {
+    "id": "RO-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „RO“."
+   }
+  ]
+ },
+ "RS": {
+  "name": "Serbien",
+  "items": [
+   {
+    "id": "RS-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "RS-beide",
+    "cat": "schrift",
+    "text": "Kyrillisch und Lateinschrift gemischt; Kyrillisch mit „ђ“, „ћ“, „џ“."
+   },
+   {
+    "id": "RS-land",
+    "cat": "landschaft",
+    "text": "Hügelige Felder, unverputzte Backsteinhäuser."
+   }
+  ]
+ },
+ "RU": {
+  "name": "Russland",
+  "items": [
+   {
+    "id": "RU-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "RU-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit „ы“ und „э“ – im Ukrainischen gibt es stattdessen „і“, „ї“, „є“."
+   },
+   {
+    "id": "RU-kz",
+    "cat": "kennzeichen",
+    "text": "Weiße Kennzeichen mit kleiner russischer Flagge und „RUS“ rechts."
+   },
+   {
+    "id": "RU-weit",
+    "cat": "landschaft",
+    "text": "Weite Birkenwälder, Holzhäuser, Plattenbauten."
+   }
+  ]
+ },
+ "SE": {
+  "name": "Schweden",
+  "items": [
+   {
+    "id": "SE-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "SE-schwed",
+    "cat": "schrift",
+    "text": "Schwedisch mit „å“, „ä“, „ö“ (kein „ø“ wie in Norwegen/Dänemark)."
+   },
+   {
+    "id": "SE-gelb",
+    "cat": "schilder",
+    "text": "Warnschilder mit gelbem Hintergrund; Mittellinien weiß (anders als Norwegen/Finnland)."
+   },
+   {
+    "id": "SE-rot",
+    "cat": "landschaft",
+    "text": "Rote Holzhäuser mit weißen Ecken, Wälder und Felsen."
+   }
+  ]
+ },
+ "SI": {
+  "name": "Slowenien",
+  "items": [
+   {
+    "id": "SI-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "SI-slow",
+    "cat": "schrift",
+    "text": "Slowenisch mit „č“, „š“, „ž“ – ohne „ć“ und „đ“ (die zeigen Kroatien)."
+   },
+   {
+    "id": "SI-alpen",
+    "cat": "landschaft",
+    "text": "Alpen und grüne Hügel, Heuharfen (Holzgestelle) auf Wiesen."
+   }
+  ]
+ },
+ "SK": {
+  "name": "Slowakei",
+  "items": [
+   {
+    "id": "SK-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "SK-slowak",
+    "cat": "schrift",
+    "text": "Slowakisch mit „ä“, „ľ“, „ĺ“, „ŕ“, „ô“ – ohne „ř“ und „ů“ (die zeigen Tschechien)."
+   },
+   {
+    "id": "SK-kz",
+    "cat": "kennzeichen",
+    "text": "EU-Kennzeichen mit „SK“ und kleinem Wappen."
+   }
+  ]
+ },
+ "SM": {
+  "name": "San Marino",
+  "items": [
+   {
+    "id": "SM-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "SM-berg",
+    "cat": "landschaft",
+    "text": "Kleiner Staat auf einem Berg, italienischer Baustil."
+   },
+   {
+    "id": "SM-kz",
+    "cat": "kennzeichen",
+    "text": "Kennzeichen ohne EU-Streifen, mit Wappen von San Marino."
+   }
+  ]
+ },
+ "TR": {
+  "name": "Türkei",
+  "items": [
+   {
+    "id": "TR-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "TR-tuerk",
+    "cat": "schrift",
+    "text": "Türkisch mit „ı“ (ohne Punkt), „ğ“, „ş“, „ç“; „cadde“ und „sokak“."
+   },
+   {
+    "id": "TR-kz",
+    "cat": "kennzeichen",
+    "text": "Weiße Kennzeichen mit blauem Streifen links und „TR“, ohne EU-Sterne."
+   },
+   {
+    "id": "TR-trocken",
+    "cat": "landschaft",
+    "text": "Viel trockenes Hügelland, Moscheen mit Minaretten in jedem Dorf."
+   }
+  ]
+ },
+ "UA": {
+  "name": "Ukraine",
+  "items": [
+   {
+    "id": "UA-seite",
+    "cat": "fahrseite",
+    "text": "Rechtsverkehr."
+   },
+   {
+    "id": "UA-kyrillisch",
+    "cat": "schrift",
+    "text": "Kyrillisch mit „і“, „ї“, „є“, „ґ“ – ohne „ы“ und „э“ (die zeigen Russland)."
+   },
+   {
+    "id": "UA-kz",
+    "cat": "kennzeichen",
+    "text": "Weiße Kennzeichen mit blau-gelber Flagge und „UA“ links."
+   },
+   {
+    "id": "UA-flach",
+    "cat": "landschaft",
+    "text": "Flache Felder, Sonnenblumen, Plattenbauten."
+   }
+  ]
+ }
+}
