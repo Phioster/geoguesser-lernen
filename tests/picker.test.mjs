@@ -22,12 +22,25 @@ test("empty lehrbuch: share redistributed", () => {
   assert.ok(Math.abs(counts.random / 10000 - 0.8235) < 0.02, JSON.stringify(counts));
 });
 
-test("lehrbuch entries are picked and tagged", () => {
+test("full lehrbuch collection gets its 15% share and is tagged", () => {
   const rng = mulberry32(2);
+  const lb = Array.from({ length: 20 }, (_, i) => ({ pano: "L" + i, lat: 1, lng: 1, country: "PL", category: "poller", note: "", at: "t" }));
+  let hits = 0;
+  for (let i = 0; i < 4000; i++) { const p = pickNext({ pool, lehrbuch: lb, stats: {}, recent: [], rng }); if (p.type === "lehrbuch") { hits++; assert.ok(p.pano.startsWith("L")); } }
+  assert.ok(Math.abs(hits / 4000 - 0.15) < 0.03, String(hits));
+});
+
+test("small lehrbuch collection gets a reduced share", () => {
+  const rng = mulberry32(4);
   const lb = [{ pano: "L1", lat: 1, lng: 1, country: "PL", category: "poller", note: "", at: "t" }];
   let hits = 0;
-  for (let i = 0; i < 2000; i++) { const p = pickNext({ pool, lehrbuch: lb, stats: {}, recent: [], rng }); if (p.type === "lehrbuch") { hits++; assert.equal(p.pano, "L1"); } }
-  assert.ok(Math.abs(hits / 2000 - 0.15) < 0.03, String(hits));
+  for (let i = 0; i < 10000; i++) if (pickNext({ pool, lehrbuch: lb, stats: {}, recent: [], rng }).type === "lehrbuch") hits++;
+  assert.ok(hits / 10000 < 0.03, String(hits));
+});
+
+test("recent lehrbuch entries are not repeated while other types have fresh places", () => {
+  const lb = [{ pano: "L1", lat: 1, lng: 1, country: "PL", category: "poller", note: "", at: "t" }];
+  for (let s = 0; s < 300; s++) assert.notEqual(pickNext({ pool, lehrbuch: lb, stats: {}, recent: ["L1"], rng: mulberry32(s) }).pano, "L1");
 });
 
 test("often missed country is picked more", () => {

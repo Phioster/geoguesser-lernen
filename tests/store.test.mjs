@@ -74,7 +74,7 @@ test("lehrbuch add/remove", () => {
   const s = createStore(fakeStorage());
   s.addLehrbuch({ pano: "x", lat: 1, lng: 2, country: "PL", category: "poller", note: "rot", at: "t" });
   assert.equal(s.lehrbuch().length, 1);
-  s.removeLehrbuch("x");
+  s.removeLehrbuch("x", "poller");
   assert.equal(s.lehrbuch().length, 0);
 });
 
@@ -84,4 +84,12 @@ test("toggleHintReport toggles", () => {
   assert.equal(s.isHintReported("PL", "PL-poller"), true);
   assert.equal(s.toggleHintReport("PL", "PL-poller"), false);
   assert.equal(s.isHintReported("PL", "PL-poller"), false);
+});
+
+test("removeLehrbuch removes only the given category of a pano", () => {
+  const s = createStore(fakeStorage());
+  s.addLehrbuch({ pano: "x", lat: 1, lng: 2, country: "PL", category: "poller", note: "", at: "t" });
+  s.addLehrbuch({ pano: "x", lat: 1, lng: 2, country: "PL", category: "masten", note: "", at: "t" });
+  s.removeLehrbuch("x", "poller");
+  assert.deepEqual(s.lehrbuch().map((e) => e.category), ["masten"]);
 });
